@@ -151,3 +151,23 @@ main h4{font-size:17px;color:var(--navy);margin:4px 0 6px}
 
 .shot a{display:block;cursor:zoom-in}
 
+
+/* summary banner */
+.banner{background:var(--navy);color:var(--white);padding:34px 36px 30px;margin:36px 0 8px;position:relative;overflow:hidden}
+.banner::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;pointer-events:none}
+.banner>*{position:relative}
+.banner .label{color:#9CC2EA}
+.banner h2{color:var(--white);margin:6px 0 20px;font-size:32px}
+.banner h3{color:var(--white);font-size:20px;margin:30px 0 12px}
+.banner .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.banner .stats div{border-top:2px solid #9CC2EA;padding-top:10px}
+.banner .stats b{display:block;font-size:34px;line-height:1.1;color:var(--white)}
+.banner .stats span{font-size:15px;color:#D5E3F3}
+.banner .reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.banner .reasons div{background:rgba(255,255,255,.07);border:1px solid rgba(156,194,234,.45);padding:14px 16px}
+.banner .reasons b{color:var(--white);font-size:16.5px}
+.banner .reasons p{color:#D5E3F3;font-size:15px;margin:6px 0 0}
+.banner .close{color:var(--white);font-size:16.5px;margin:22px 0 0;padding-top:16px;border-top:1px solid rgba(156,194,234,.45);max-width:none}
+@media (max-width:960px){.banner .stats,.banner .reasons{grid-template-columns:1fr}}
+.banner .stats span{display:block;margin-top:6px;line-height:1.45}
+

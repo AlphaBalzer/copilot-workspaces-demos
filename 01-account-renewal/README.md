@@ -83,7 +83,7 @@ Fabrikam's FieldOps renewal with Contoso Freight, starting 1 February 2027. We k
 
 Select the gear icon at the bottom right, then **Custom instructions**. Paste the text from [instructions.md](instructions.md) and select **Save**.
 
-![Custom instructions](screenshots/02-custom-instructions.png)
+![Custom instructions](screenshots/02-custom-instructions-dialog.png)
 
 ### 3. Invite the finance reviewer (Maya, 2 minutes)
 Select **Invite new members** at the top right and add the colleague playing Sam. Files in the workspace are shared with members automatically. Each person's chats are private, so Copilot's answers go on a page.
@@ -173,9 +173,19 @@ Bold entries are the four terms the 20 November brief showed as agreed when they
 
 ![Priya's answer](screenshots/e4-priya-answer.png)
 
-### Why this needed a workspace
+### Summary: what the workspace achieved
 
-- Sam and Priya didn't have to be sent the files. They were in the workspace from step 2.
-- Every chat followed the same custom instructions, so Sam's and Priya's answers used the same rule for "accepted" as Maya's.
-- The brief lived on a shared page. Copilot updated it after the call, and Sam's check stayed on it.
-- With a single Copilot chat, the answer would stay in Maya's chat history. Sam and Priya would need their own copies of the files, and each would have to give Copilot the same rules in their own chats.
+| | |
+|---|---|
+| **8 of 8** | renewal terms listed with a status, a quote and the file it came from |
+| **4** | errors found in the earlier brief before it reached the customer call |
+| **1 page** | used by Maya, Sam and Priya, and updated after the next call |
+| **1 open item** | found by Priya, who wasn't on any call |
+
+**Why a workspace was the right tool**
+
+- **Same files, same rules.** The three files were added once. The custom instructions applied to Maya's, Sam's and Priya's chats, so everyone used the same test for "accepted".
+- **One shared brief.** Chats are private to each person. The brief was saved as a page, so Sam could check and sign it and Priya could use it.
+- **Kept up to date.** After the call, Maya added the new notes. Copilot updated the same page and kept Sam's finance check.
+
+A single Copilot chat would have given Maya the same first answer. Sam and Priya couldn't have seen it, checked it or updated it from the same files and rules.

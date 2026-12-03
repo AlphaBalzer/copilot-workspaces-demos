@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Demo A: Q4 account renewal | Copilot Workspaces demo kits</title>
 <meta name="description" content="A fictional Copilot Workspaces scenario: Fabrikam renews its contract with Contoso Freight. Download the files and run it in your own tenant.">
-<link rel="stylesheet" href="../assets/site.css?v=5">
+<link rel="stylesheet" href="../assets/site.css?v=6">
 </head>
 <body>
 
@@ -228,7 +228,7 @@
         <li>Select the gear icon at the bottom right, then <b>Custom instructions</b>.</li>
         <li>Paste the text from <a href="https://github.com/AlphaBalzer/copilot-workspaces-demos/blob/main/01-account-renewal/instructions.md">instructions.md</a> and select <b>Save</b>.</li>
       </ol></div>
-      <figure class="shot narrow"><a href="screenshots/02-custom-instructions.png" target="_blank" title="Open full size"><img src="screenshots/02-custom-instructions.png" alt="Custom instructions dialog showing the start of the pasted instructions" loading="lazy"></a></figure>
+      <figure class="shot narrow"><a href="screenshots/02-custom-instructions-dialog.png" target="_blank" title="Open full size"><img src="screenshots/02-custom-instructions-dialog.png" alt="Custom instructions dialog showing the start of the pasted instructions" loading="lazy"></a></figure>
       <div class="part check"><div class="tag">Check</div><p>The workspace shows the three files under <b>Content</b>. After about a minute, the Pulse page shows a shared goal about the 10 December call.</p></div>
     </section>
 
@@ -339,13 +339,23 @@
         </div>
       </div>
 
-      <h3>Why this needed a workspace</h3>
-      <ul>
-        <li>Sam and Priya didn't have to be sent the files. They were in the workspace from step 2.</li>
-        <li>Every chat followed the same custom instructions, so Sam's and Priya's answers used the same rule for "accepted" as Maya's.</li>
-        <li>The brief lived on a shared page. Copilot updated it after the call, and Sam's check stayed on it.</li>
-        <li>With a single Copilot chat, the answer would stay in Maya's chat history. Sam and Priya would need their own copies of the files, and each would have to give Copilot the same rules in their own chats.</li>
-      </ul>
+      <div class="banner">
+        <div class="label">Summary</div>
+        <h2>What the workspace achieved</h2>
+        <div class="stats">
+          <div><b>8 of 8</b><span>renewal terms listed with a status, a quote and the file it came from</span></div>
+          <div><b>4</b><span>errors found in the earlier brief before it reached the customer call</span></div>
+          <div><b>1 page</b><span>used by Maya, Sam and Priya, and updated after the next call</span></div>
+          <div><b>1 open item</b><span>found by Priya, who wasn't on any call</span></div>
+        </div>
+        <h3>Why a workspace was the right tool</h3>
+        <div class="reasons">
+          <div><b>Same files, same rules</b><p>The three files were added once. The custom instructions applied to Maya's, Sam's and Priya's chats, so everyone used the same test for "accepted".</p></div>
+          <div><b>One shared brief</b><p>Chats are private to each person. The brief was saved as a page, so Sam could check and sign it and Priya could use it.</p></div>
+          <div><b>Kept up to date</b><p>After the call, Maya added the new notes. Copilot updated the same page and kept Sam's finance check.</p></div>
+        </div>
+        <p class="close">A single Copilot chat would have given Maya the same first answer. Sam and Priya couldn't have seen it, checked it or updated it from the same files and rules.</p>
+      </div>
     </section>
 
   </main>
