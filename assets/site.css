@@ -83,7 +83,7 @@ tr:nth-child(even) td{background:#F8FAFD}
 .shot{margin:18px 0 6px;border:1px solid var(--rule);background:var(--paper);padding:10px}
 .shot img{border:1px solid var(--rule)}
 .shot figcaption{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:8px}
-.prompt{background:var(--navy);color:#EAF2FB;padding:16px 20px;font-family:var(--mono);font-size:14.5px;line-height:1.6;margin:12px 0;position:relative;white-space:pre-wrap}
+.prompt{background:var(--navy);color:#EAF2FB;padding:16px 84px 16px 20px;font-family:var(--mono);font-size:14.5px;line-height:1.6;margin:12px 0;position:relative;white-space:pre-wrap}
 .prompt button{position:absolute;top:8px;right:8px;background:transparent;border:1px solid #6E94C2;color:#D5E3F3;font-family:var(--mono);font-size:11px;padding:4px 8px;cursor:pointer;text-transform:uppercase}
 .prompt button:hover{background:#2A4A78}
 .look{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}

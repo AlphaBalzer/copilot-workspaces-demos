@@ -251,7 +251,7 @@
           </ol>
           <figure class="shot"><img src="screenshots/02-create-workspace.png" alt="Create a shared workspace dialog with name, description and three files selected" loading="lazy"><figcaption>screenshots/02-create-workspace.png</figcaption></figure>
           <ol start="5">
-            <li>Open the settings menu (gear, bottom right) → <b>Custom instructions</b>. Paste the text from <a href="instructions.md">instructions.md</a> and select <b>Save</b>. The instructions apply to everyone in the workspace.</li>
+            <li>Open the settings menu (gear, bottom right) → <b>Custom instructions</b>. Paste the text from <a href="https://github.com/AlphaBalzer/copilot-workspaces-demos/blob/main/01-account-renewal/instructions.md">instructions.md</a> and select <b>Save</b>. The instructions apply to everyone in the workspace.</li>
           </ol>
           <figure class="shot"><img src="screenshots/02-custom-instructions.png" alt="Custom instructions dialog with the renewal rules pasted in" loading="lazy"><figcaption>screenshots/02-custom-instructions.png</figcaption></figure>
           <div class="callout"><b>What you'll see.</b> Within a minute, Pulse summarises the workspace and sets a shared goal from the files. In our run it wrote: "Settle term length, payment terms and training days on 10 December 2026."</div>
@@ -411,8 +411,9 @@
 
 <script>
 function copyText(btn){
-  const t = btn.parentElement.innerText.replace(/^Copy\s*/,'').replace(/^Copied\s*/,'').trim();
-  navigator.clipboard.writeText(t).then(()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1500)});
+  const c = btn.parentElement.cloneNode(true);
+  c.querySelector('button').remove();
+  navigator.clipboard.writeText(c.textContent.trim()).then(()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1500)});
 }
 </script>
 </body>
