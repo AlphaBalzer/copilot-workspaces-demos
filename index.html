@@ -4,81 +4,57 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Copilot Workspaces demo kits</title>
-<meta name="description" content="Fictional, runnable scenarios for Copilot Workspaces. Read the brief, download the files, run it in your own tenant.">
+<meta name="description" content="Fictional scenarios for Copilot Workspaces. Download the files and run each one in your own tenant.">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="./"><span class="mark">CW</span>Copilot Workspaces / Demo kits</a>
-    <nav class="nav"><a href="#kits">Kits</a><a href="#how">How they work</a><a href="https://github.com/AlphaBalzer/copilot-workspaces-demos">GitHub</a></nav>
+    <a class="gh" href="https://github.com/AlphaBalzer/copilot-workspaces-demos">View on GitHub</a>
   </div>
 </header>
 
 <div class="hero">
-  <div class="wrap">
+  <div class="wrap" style="grid-template-columns:1fr">
     <div>
-      <div class="kicker">Customer engagement runbook &nbsp;/&nbsp; Section 02 &nbsp;/&nbsp; Demo kits</div>
-      <h1>Three teams that return to the same work</h1>
-      <p class="lede">Each kit is a fictional company with a real problem: a shared output that gets updated every cycle and checked by someone other than the author. Read the brief, download the files and run it in your own tenant.</p>
+      <div class="label">Customer engagement runbook &nbsp;/&nbsp; Section 02 &nbsp;/&nbsp; Demo kits</div>
+      <h1>Copilot Workspaces demo kits</h1>
+      <p>Three fictional scenarios. Each one has background on the company, the sample files, the prompts to type and screenshots of each step. Download a kit and run it in your own tenant with one or two colleagues.</p>
     </div>
   </div>
 </div>
-<div class="notice"><div class="wrap">Fictional people, companies and files. Don't use customer data in a demo.</div></div>
+<div class="notice"><div class="wrap">All people, companies and files are fictional. Don't use customer data in a demo.</div></div>
 
-<section id="kits">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="num">Kits</div>
-      <div><h2>Pick a scenario</h2><p>Start with the one that looks most like work your team does today.</p></div>
+<main class="wrap">
+  <div class="kits">
+    <a class="kit" href="01-account-renewal/">
+      <img src="assets/maya.png" alt="Maya" width="88" height="88">
+      <div class="label">A / Sales / Q4 account renewal</div>
+      <h3>Maya: renewal brief for Contoso Freight</h3>
+      <p>An account manager and a finance reviewer agree which terms the customer has accepted in writing. After the next call, the deal desk uses the same page to write the order form.</p>
+      <span class="state">Available</span>
+    </a>
+    <div class="kit soon">
+      <img src="assets/theo.png" alt="Theo" width="88" height="88">
+      <div class="label">B / Leadership / Monthly business review</div>
+      <h3>Theo: monthly business review</h3>
+      <p>A business operations lead prepares the monthly review agenda. Open decisions and their owners carry over to the next month.</p>
+      <span class="state">Coming soon</span>
     </div>
-    <div class="body">
-      <div class="kits">
-        <a class="kit" href="01-account-renewal/">
-          <img src="assets/maya.png" alt="Maya" width="88" height="88">
-          <div class="label">A / Sales / Q4 account renewal</div>
-          <h3>Maya: Fabrikam renews Contoso Freight</h3>
-          <p style="margin:0;font-size:15.5px">Sales and finance disagree about which terms the customer has accepted. One brief settles it, and the deal desk picks it up after the call.</p>
-          <span class="verified" style="align-self:flex-start">Ready · tested 3 Dec 2026</span>
-        </a>
-        <div class="kit disabled">
-          <img src="assets/theo.png" alt="Theo" width="88" height="88">
-          <div class="label">B / Leadership / Monthly business review</div>
-          <h3>Theo: monthly business review</h3>
-          <p style="margin:0;font-size:15.5px">Last month's decisions and owners carry forward into the next review.</p>
-          <span class="soon">In preparation</span>
-        </div>
-        <div class="kit disabled">
-          <img src="assets/leila.png" alt="Leila" width="88" height="88">
-          <div class="label">C / Legal operations / Contract exception review</div>
-          <h3>Leila: contract exception review</h3>
-          <p style="margin:0;font-size:15.5px">A clause changes between redlines. Counsel needs to know why, and who can accept it.</p>
-          <span class="soon">In preparation</span>
-        </div>
-      </div>
+    <div class="kit soon">
+      <img src="assets/leila.png" alt="Leila" width="88" height="88">
+      <div class="label">C / Legal operations / Contract exception review</div>
+      <h3>Leila: contract exception review</h3>
+      <p>Commercial counsel compares a redline with the approved clause playbook, then checks what changed in the next redline.</p>
+      <span class="state">Coming soon</span>
     </div>
   </div>
-</section>
-
-<section id="how" class="alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="num">How they work</div>
-      <div><h2>Same shape, every kit</h2></div>
-    </div>
-    <div class="body">
-      <div class="cols">
-        <div class="card"><div class="label">Read</div><h3>The brief</h3><p>Overview, the company's history, the customer and the ask, written as the people in the scenario would see it.</p></div>
-        <div class="card"><div class="label">Download</div><h3>The kit</h3><p>Word and Excel files that agree where they should and disagree where the demo needs them to, plus prompts and custom instructions.</p></div>
-        <div class="card"><div class="label">Run</div><h3>The runbook</h3><p>Five steps with screenshots from a tested run, an answer key and the three things to point out in the room.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
+</main>
 
 <footer>
   <div class="wrap">
-    <div>Copilot Workspaces demo kits. Fictional companies, people and data for demonstrations only.<br>Not an official Microsoft publication. Product screens change; check against your tenant.</div>
+    <div>Copilot Workspaces demo kits. All companies, people and data are fictional.<br>Not an official Microsoft publication. Product screens may differ from the screenshots.</div>
     <div><a href="https://github.com/AlphaBalzer/copilot-workspaces-demos">GitHub</a></div>
   </div>
 </footer>

@@ -1,58 +1,58 @@
 # Demo A: Q4 account renewal
 
-**Run Maya's scenario in your own tenant.** Fabrikam is renewing its FieldOps contract with Contoso Freight. Sales and finance have different answers to the same question: which terms has Contoso accepted? You'll build one renewal brief in a Copilot workspace, have finance check it, and hand it to the deal desk after the next call.
+Maya Reyes is an account manager at Fabrikam. Her customer, Contoso Freight, renews on 1 February 2027, and sales and finance disagree on which terms Contoso has accepted. In this demo you set up Maya's workspace, have a colleague check the renewal brief, and then add the notes from the next customer call.
 
-**Read the full brief, with screenshots:** https://alphabalzer.github.io/copilot-workspaces-demos/01-account-renewal/
+Web version with screenshots: https://alphabalzer.github.io/copilot-workspaces-demos/01-account-renewal/
 
-> Fabrikam, Contoso Freight, the people, the emails and the figures are fictional. Don't use customer data in a demo.
+Fabrikam, Contoso Freight and all people, emails and figures in this kit are fictional. Don't use customer data in a demo.
 
 | | |
 |---|---|
-| Workspace | `Q4 renewal – Contoso` |
-| Page | `Renewal brief` |
-| Time | 45 minutes, plus 10 for the return visit |
-| People | You (Maya), one colleague (Sam, finance), optionally a second (Priya, deal desk) |
-| Tested | End to end on 3 December 2026 |
+| Workspace name | `Q4 renewal – Contoso` |
+| Page name | `Renewal brief` |
+| Time | About 45 minutes |
+| People | You (Maya), one colleague (Sam), optionally a second colleague (Priya) |
 
-## What's in this folder
+## Background
 
-| Path | What it is |
-|---|---|
-| `README.md` | This file: the scenario, roles and the demo script |
-| `sample-files/` | Pricing proposal v3, call notes, previous brief |
-| `sample-files/round-2/` | Call notes from 10 December, for the next cycle |
-| `screenshots/` | One screenshot per step, numbered |
-| `prompts.md` | The prompts to type, in order, with what a good answer contains |
-| `instructions.md` | Custom instructions for the workspace |
-| `demo-kit-account-renewal.zip` | Everything above in one download |
+**Fabrikam** sells FieldOps Cloud, software that schedules maintenance jobs and tracks parts for field technicians. It was founded in Brisbane in 2011 and has 480 staff. About 70% of its revenue comes from renewals. In 2026, a renewal with another customer was delayed by six weeks because sales and finance quoted different discounts. Finance now checks every renewal brief before the customer call.
 
-## The scenario
+**Contoso Freight** moves freight by road and rail across eastern Australia. It has used FieldOps since 2021, and its contract ends on 31 January 2027. It wants to go from 1,200 to 1,350 seats for a new depot in Brisbane. Pricing proposal v3 was sent on 17 November. Contoso has confirmed some terms by email and asked for changes to others on calls.
 
-**Fabrikam** (founded 2011, Brisbane, 480 staff) sells FieldOps Cloud, which schedules maintenance work for field technicians. Seventy per cent of its revenue comes from renewals. In 2026, a renewal slipped six weeks because sales and finance quoted different discount terms.
+**The request.** On 2 December, Maya's manager, Elena Vasquez, asked for a renewal brief that finance has checked before the 10 December call. For each term, it should show whether Contoso has accepted it in writing, where that is written down, and who is following up. It has to be in a shared workspace so the deal desk can write the order form from it after the call.
 
-**Contoso Freight** has used FieldOps since 2021. Its contract ends on 31 January 2027. It wants to grow from 1,200 to 1,350 seats for a new depot at Eagle Farm, Brisbane. Proposal v3 went out on 17 November. Contoso has confirmed some terms by email, pushed back on others during calls, and said a few things that sound like agreement but aren't.
+## People
 
-**The ask.** Elena Vasquez, Head of Sales, wants one renewal brief before the 10 December call that finance has checked. For every term, it should show whether Contoso has accepted it in writing, the source, and who follows up. It has to live in a shared workspace so the deal desk can pick it up after the call.
+| Name | Company | Role | In the demo |
+|---|---|---|---|
+| Maya Reyes | Fabrikam | Account Manager | You |
+| Sam Okafor | Fabrikam | Finance Business Partner | Colleague 1 |
+| Priya Nair | Fabrikam | Deal Desk Analyst | Colleague 2, or you |
+| Tom Becker | Fabrikam | Services Lead | Named in the files |
+| Hannah Moore, Daniel Brooks, Grace Liu, Luis Ortega | Contoso Freight | CFO, Procurement Lead, Legal Counsel, Head of Fleet Operations | Named in the files |
 
-## Roles
+## Files
 
-| Person | Company | Role in the demo |
+| Path | What it contains | When you use it |
 |---|---|---|
-| Maya Reyes | Fabrikam | Account Manager. **You play Maya.** |
-| Sam Okafor | Fabrikam | Finance Business Partner. Checks each term against the proposal. |
-| Priya Nair | Fabrikam | Deal Desk Analyst. Opens the workspace after the call. |
-| Tom Becker | Fabrikam | Services Lead. Mentioned only. |
-| Hannah Moore, Daniel Brooks, Grace Liu, Luis Ortega | Contoso Freight | In the files only. |
+| `sample-files/Contoso Freight - Call notes.docx` | Notes from calls on 12 and 19 November, and Contoso's emails up to 26 November | Step 1 |
+| `sample-files/Contoso Freight - Pricing proposal v3.xlsx` | Line items, the Terms sheet (T1 to T8) with conditions, and version history | Step 1 |
+| `sample-files/Contoso Freight - Previous renewal brief (20 Nov).docx` | Maya's earlier brief. Some statuses in it are wrong. | Step 1 |
+| `sample-files/round-2/Contoso Freight - Call notes 10 Dec.docx` | Notes from the 10 December call and the emails sent the next day | Step 5 |
+| `instructions.md` | Custom instructions for the workspace | Step 2 |
+| `prompts.md` | Every prompt, in order | Steps 4 and 5 |
+| `screenshots/` | One or more screenshots per step | Reference |
+| `demo-kit-account-renewal.zip` | All of the above in one file | |
 
-## Demo script
+## Steps
 
-### 1. Save the sample files to a folder you own
-Upload the three files in `sample-files/` to a OneDrive or SharePoint folder you own. Keep `round-2/` back for step 5.
+### 1. Save the files to a folder you own (Maya, 5 minutes)
+Upload the three files in `sample-files/` to a OneDrive or SharePoint folder you own. Keep the `round-2/` file for step 5.
 
 ![Step 1](screenshots/01-files-in-onedrive.png)
 
-### 2. Create the workspace and add the three files
-In the Microsoft Copilot app (`copilot.cloud.microsoft`), go to **Workspaces → Create a workspace**. Name it `Q4 renewal – Contoso`, paste the description below, add the three files and select **Create**.
+### 2. Create the workspace and add the three files (Maya, 5 minutes)
+In the Microsoft Copilot app (`copilot.cloud.microsoft`), select **Workspaces**, then **Create a workspace**. Name it `Q4 renewal – Contoso`, paste this description, select the three files and select **Create**.
 
 ```text
 Fabrikam's FieldOps renewal with Contoso Freight, starting 1 February 2027. We keep one renewal brief that shows which terms Contoso has accepted in writing, which are still open, the source for each and who follows up. Finance checks every term against the pricing proposal.
@@ -60,66 +60,66 @@ Fabrikam's FieldOps renewal with Contoso Freight, starting 1 February 2027. We k
 
 ![Step 2](screenshots/02-create-workspace.png)
 
-Then open the settings menu (gear, bottom right) → **Custom instructions**, paste the text from [instructions.md](instructions.md) and select **Save**.
+Select the gear icon at the bottom right, then **Custom instructions**. Paste the text from [instructions.md](instructions.md) and select **Save**.
 
-![Step 2, custom instructions](screenshots/02-custom-instructions.png)
+![Custom instructions](screenshots/02-custom-instructions.png)
 
-### 3. Invite a colleague as the finance reviewer
-Select **Invite new members** at the top right and add your colleague. Content added to the workspace is shared with members automatically. Ask them to open each file from the Content list.
+### 3. Invite the finance reviewer (Maya, 2 minutes)
+Select **Invite new members** at the top right and add the colleague playing Sam. Files in the workspace are shared with members automatically. Each person's chats are private, so Copilot's answers go on a page.
 
 ![Step 3](screenshots/03-invite-reviewer.png)
 
-Chats are private to the person who starts them. Pages are shared. That's why the answer goes on a page.
-
-### 4. Type the starter prompt and save the answer to "Renewal brief"
+### 4. Write the renewal brief (Maya, 10 minutes)
 
 ```text
 Which renewal terms have written acceptance? List the open terms, the source for each and who needs to follow up.
 ```
 
-![Step 4, answer](screenshots/04-starter-prompt.png)
+You should see seat count, list price and the 4% price-rise cap as accepted, Premium Support as declined, and term length, discount, payment terms and training as open.
+
+![Step 4](screenshots/04-starter-prompt.png)
 
 ```text
 Save this answer to a new page in the workspace called "Renewal brief". Keep both tables and the sources. Add a line at the top: "Prepared by Maya Reyes, 3 December 2026. Finance check: not yet done."
 ```
 
-![Step 4, page](screenshots/04-renewal-brief.png)
+![Renewal brief page](screenshots/04-renewal-brief.png)
 
-### 5. The reviewer checks each term, then the next reviewer picks it up
+### 5. Finance checks the brief, then the next call is added (Sam, Maya, Priya, 20 minutes)
 
-**5a. Sam (finance)** starts a new chat in the workspace:
+**5a. Sam** starts a new chat in the workspace:
 
 ```text
 Check every term on the Renewal brief page against the Terms sheet in the pricing proposal v3. Flag any term marked accepted where the proposal has a condition that isn't met.
 ```
 
-Sam opens the Terms sheet and checks each line himself. Watch **T4, the 7% discount**. Daniel's email of 26 November says it "looks good" and has been "noted", but the proposal says 7% applies only to a 36-month term, and the term isn't settled. If the page says **Accepted**, Sam changes it to **Proposed**. He then replaces "Finance check: not yet done" with his name and the date.
+Sam checks the Terms sheet himself. The 7% discount (T4) applies only to a 36-month term, and Contoso hasn't agreed to 36 months yet. If the page says the discount is accepted, Sam changes it to proposed. He then replaces "Finance check: not yet done" with his name and the date.
 
 ![Step 5a](screenshots/05-reviewer-check.png)
 
-**5b. After the 10 December call**, Maya adds `round-2/Contoso Freight - Call notes 10 Dec.docx` to the folder and to the workspace, then types:
+**5b. Maya** uploads `round-2/Contoso Freight - Call notes 10 Dec.docx` to the folder, adds it to the workspace (paperclip icon next to **Content**, then **Work content**) and types:
 
 ```text
 I've added the notes from the 10 December call. Update the Renewal brief: which terms changed status, and what is still open?
 ```
 
+You should see term length, the discount and training change to accepted. Payment terms are the only open term.
+
 ![Step 5b](screenshots/05-next-cycle.png)
 
-**5c. Priya (deal desk)** wasn't on any of the calls. She opens the workspace and types:
+**5c. Priya** opens the workspace and types:
 
 ```text
 I'm preparing the order form for Contoso Freight. What is still open, who owns it, and what should I leave off the form?
 ```
 
+You should see that payment terms are open (Sam decides by 18 December) and Premium Support is left off the form.
+
 ![Step 5c](screenshots/05-next-reviewer.png)
 
-## What to look for
+The 10 December files are dated after 3 December 2026. If you run the demo before 11 December 2026, tell Copilot to treat today as 11 December 2026.
 
-1. **Each term has its source next to it.** Every accepted term quotes the email, with the sender and date.
-2. **The reviewer changes "accepted" to "proposed".** A term that depends on an open term can't be accepted yet.
-3. **The next reviewer finds the open item without asking.** Payment terms are open. Sam owes an answer by 18 December.
-
-## Answer key
+## Expected answers
 
 **After step 4 (3 December)**
 
@@ -127,11 +127,11 @@ I'm preparing the order form for Contoso Freight. What is still open, who owns i
 |---|---|---|
 | T1 Seat count: 1,350 | Accepted | Daniel Brooks email, 14 Nov |
 | T3 List price: AUD 44.00 | Accepted | Daniel Brooks email, 14 Nov |
-| T5 Uplift: CPI, capped at 4% | Accepted | Grace Liu email, 21 Nov |
+| T5 Annual price rise: CPI, capped at 4% | Accepted | Grace Liu email, 21 Nov |
 | T7 Premium Support | Declined | Daniel Brooks email, 21 Nov |
-| T2 Term length: 36 months | Open | Call 2, 19 Nov: Hannah prefers 24 |
-| T4 Discount: 7% | Proposed | Proposal v3 T4 needs 36 months; 26 Nov email only "noted" it |
-| T6 Payment terms: 30 days | Open | Call 2, 19 Nov: Contoso asked for 45 |
-| T8 Training: 2 days | Open | Call 2, 19 Nov: Luis asked for 3 |
+| T2 Term length: 36 months | Open | Call, 19 Nov: Hannah wants 24 months |
+| T4 Discount: 7% | Proposed | Proposal v3, T4: only with 36 months |
+| T6 Payment terms: 30 days | Open | Call, 19 Nov: Contoso wants 45 days |
+| T8 Training: 2 days | Open | Call, 19 Nov: Luis wants 3 days |
 
-**After step 5 (11 December):** T2 (36 months with a month-24 break), T4 (7%) and T8 (3 days) are accepted by email on 11 December. **T6 payment terms is the only open item**, and Sam Okafor decides by 18 December. T7 Premium Support stays off the order form.
+**After step 5 (11 December):** T2 (36 months, with a break at month 24), T4 (7%) and T8 (3 days) are accepted in emails dated 11 December. T6, payment terms, is the only open term. Sam decides by 18 December. T7, Premium Support, stays off the order form.

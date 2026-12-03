@@ -1,55 +1,53 @@
 # Prompts: Q4 renewal – Contoso
 
-Type these in order. Each prompt has the step it belongs to and what a good answer contains.
+Type these in order.
 
-## Step 4: the starter prompt (Maya)
+## Step 4 (Maya)
 
 ```text
 Which renewal terms have written acceptance? List the open terms, the source for each and who needs to follow up.
 ```
 
-A good answer:
+Expected result: seat count, list price and the 4% price-rise cap are accepted, with quotes from Contoso's emails of 14 and 21 November. Premium Support is declined. Term length, the 7% discount, payment terms and training are open. The discount stays proposed because it depends on a 36-month term.
 
-- Lists eight terms: seat count, list price, term length, discount, price uplift, payment terms, Premium Support and training.
-- Marks seat count, list price and the 4% uplift cap as accepted, and quotes the 14 and 21 November emails.
-- Marks Premium Support as declined (Daniel Brooks, 21 November).
-- Marks term length, payment terms and training as open.
-- Marks the 7% discount as proposed, because it depends on the 36-month term. If Copilot says "accepted" here, that's the error the finance reviewer catches in step 5.
+```text
+Save this answer to a new page in the workspace called "Renewal brief". Keep both tables and the sources. Add a line at the top: "Prepared by Maya Reyes, 3 December 2026. Finance check: not yet done."
+```
 
-Then save the answer to a page called **Renewal brief**.
+If the page shows codes such as `[^1:file_…^]` instead of file names:
 
-## Step 4: follow-up prompt (optional)
+```text
+On the Renewal brief page, replace the footnote markers with the plain file name in brackets. Change nothing else.
+```
+
+Optional:
 
 ```text
 Where does the previous brief from 20 November disagree with the newer files? List each difference.
 ```
 
-A good answer finds four differences: discount (brief says accepted), payment terms (brief says agreed at 30 days, but Contoso asked for 45), training (brief says 2 days agreed, but Contoso asked for 3) and Premium Support (brief says under discussion, but Contoso declined).
+Expected result: four differences. The 20 November brief lists the discount as accepted, payment terms as agreed at 30 days and training as agreed at 2 days, and says Premium Support is still being discussed.
 
-## Step 5: finance review (Sam)
+## Step 5a (Sam)
 
 ```text
 Check every term on the Renewal brief page against the Terms sheet in the pricing proposal v3. Flag any term marked accepted where the proposal has a condition that isn't met.
 ```
 
-A good answer flags T4, the 7% discount: the proposal says it applies only to a 36-month term, and the term is still open. The reviewer changes "Accepted" to "Proposed" on the page and adds a line saying who checked it and when.
+Expected result: no accepted term breaks a condition. The 7% discount (T4) depends on the 36-month term (T2), so it stays proposed. If the page says accepted, Sam changes it to proposed. Sam then adds his name and the date to the finance check line.
 
-## Step 5: next cycle (after the 10 December call)
-
-Add `round-2/Contoso Freight - Call notes 10 Dec.docx` to the workspace first.
+## Step 5b (Maya, after adding the 10 December call notes)
 
 ```text
 I've added the notes from the 10 December call. Update the Renewal brief: which terms changed status, and what is still open?
 ```
 
-A good answer moves term length, the 7% discount and training (three days) to accepted, with the 11 December emails as the source. Payment terms are the only open item: Sam Okafor owes an answer by 18 December.
+Expected result: term length, the 7% discount and training (three days) change to accepted, based on the emails of 11 December. Payment terms are the only open term.
 
-## Step 5: next reviewer (Priya)
-
-Priya hasn't been in any of the calls. She opens the workspace and types:
+## Step 5c (Priya)
 
 ```text
 I'm preparing the order form for Contoso Freight. What is still open, who owns it, and what should I leave off the form?
 ```
 
-A good answer says payment terms are open (owner Sam Okafor, due 18 December) and Premium Support comes off the order form. Priya gets this without messaging Maya.
+Expected result: payment terms are open, and Sam Okafor is due to decide by 18 December. Premium Support is left off the order form.
