@@ -13,6 +13,27 @@ Fabrikam, Contoso Freight and all people, emails and figures in this kit are fic
 | Time | About 45 minutes |
 | People | You (Maya), one colleague (Sam), optionally a second colleague (Priya) |
 
+## What the demo shows
+
+Maya needs a renewal brief that lists every term, whether Contoso has accepted it in writing, and who is following up. Sam in finance checks it. After the next call, Priya on the deal desk writes the order form from it. By the end of the demo you will have seen:
+
+1. Copilot reads three files and lists all eight renewal terms. Each accepted term is quoted from Contoso's email, with the sender and date.
+2. Copilot finds the terms where Maya's earlier brief is wrong.
+3. Sam checks the brief against the pricing proposal and signs it on the same page.
+4. After the next call, Copilot updates the same page. Priya, who wasn't on any call, sees the one term that is still open.
+
+## Why use a workspace for this
+
+| What the job needs | What the workspace does | Step |
+|---|---|---|
+| Maya, Sam and Priya work from the same files | You add the files once. Everyone you invite can open them and ask Copilot about them. | 2, 3 |
+| Everyone's answers follow the same rule: only a written confirmation counts as accepted | Custom instructions apply to every member's chats in the workspace. | 2 |
+| One brief that everyone sees | Each person's chats are private, but pages are shared. The brief is saved as a page. | 4 |
+| The brief changes after each call | You add the new call notes. Copilot updates the existing page and keeps Sam's sign-off line. | 5 |
+| Someone new can pick up the work | Priya asks Copilot in the workspace. The answer comes from the same page and files. | 5 |
+
+If one person needs a single answer from these files, a Copilot chat with the files attached is enough. Use a workspace when several people need the same files and the same output, and the output changes over time.
+
 ## Background
 
 **Fabrikam** sells FieldOps Cloud, software that schedules maintenance jobs and tracks parts for field technicians. It was founded in Brisbane in 2011 and has 480 staff. About 70% of its revenue comes from renewals. In 2026, a renewal with another customer was delayed by six weeks because sales and finance quoted different discounts. Finance now checks every renewal brief before the customer call.
@@ -119,19 +140,42 @@ You should see that payment terms are open (Sam decides by 18 December) and Prem
 
 The 10 December files are dated after 3 December 2026. If you run the demo before 11 December 2026, tell Copilot to treat today as 11 December 2026.
 
-## Expected answers
+## What the workspace did
 
-**After step 4 (3 December)**
+Results from our run on 3 December 2026.
 
-| Term | Status | Source |
-|---|---|---|
-| T1 Seat count: 1,350 | Accepted | Daniel Brooks email, 14 Nov |
-| T3 List price: AUD 44.00 | Accepted | Daniel Brooks email, 14 Nov |
-| T5 Annual price rise: CPI, capped at 4% | Accepted | Grace Liu email, 21 Nov |
-| T7 Premium Support | Declined | Daniel Brooks email, 21 Nov |
-| T2 Term length: 36 months | Open | Call, 19 Nov: Hannah wants 24 months |
-| T4 Discount: 7% | Proposed | Proposal v3, T4: only with 36 months |
-| T6 Payment terms: 30 days | Open | Call, 19 Nov: Contoso wants 45 days |
-| T8 Training: 2 days | Open | Call, 19 Nov: Luis wants 3 days |
+| Term | Maya's brief, 20 Nov | Renewal brief in the workspace, 3 Dec | What the files say |
+|---|---|---|---|
+| Seat count: 1,350 | Accepted | Accepted | Daniel Brooks email, 14 Nov |
+| List price: AUD 44.00 | Accepted | Accepted | Daniel Brooks email, 14 Nov |
+| Term length: 36 months | **Agreed in principle** | Open | Hannah asked for 24 months on 19 Nov |
+| Discount: 7% | **Accepted** | Proposed | Only with 36 months (proposal T4). The 26 Nov email says "looks good", not accepted. |
+| Price rise cap: 4% | With Contoso legal | Accepted | Grace Liu email, 21 Nov |
+| Payment terms: 30 days | **Agreed** | Open | Daniel asked for 45 days on 19 Nov |
+| Premium Support | Under discussion | Declined | Daniel Brooks email, 21 Nov |
+| Training: 2 days | **Agreed** | Open | Luis asked for 3 days on 19 Nov |
 
-**After step 5 (11 December):** T2 (36 months, with a break at month 24), T4 (7%) and T8 (3 days) are accepted in emails dated 11 December. T6, payment terms, is the only open term. Sam decides by 18 December. T7, Premium Support, stays off the order form.
+Bold entries are the four terms the 20 November brief showed as agreed when they weren't.
+
+**Copilot found where the old brief was wrong (step 4)**
+
+![Old brief errors](screenshots/e1-old-brief-errors.png)
+
+**"Looks good" was not counted as accepted (step 5a)**
+
+![Sam's check](screenshots/e2-looks-good-not-accepted.png)
+
+**The same page was updated after the call, and Sam's check stayed on it (step 5b)**
+
+![Updated page](screenshots/e3-same-page-updated.png)
+
+**Priya found the open item without being on any call (step 5c)**
+
+![Priya's answer](screenshots/e4-priya-answer.png)
+
+### Why this needed a workspace
+
+- Sam and Priya didn't have to be sent the files. They were in the workspace from step 2.
+- Every chat followed the same custom instructions, so Sam's and Priya's answers used the same rule for "accepted" as Maya's.
+- The brief lived on a shared page. Copilot updated it after the call, and Sam's check stayed on it.
+- With a single Copilot chat, the answer would stay in Maya's chat history. Sam and Priya would need their own copies of the files, and each would have to give Copilot the same rules in their own chats.

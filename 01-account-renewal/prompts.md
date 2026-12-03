@@ -26,7 +26,7 @@ Optional:
 Where does the previous brief from 20 November disagree with the newer files? List each difference.
 ```
 
-Expected result: four differences. The 20 November brief lists the discount as accepted, payment terms as agreed at 30 days and training as agreed at 2 days, and says Premium Support is still being discussed.
+Expected result: the 20 November brief overstates four terms (term length, discount, payment terms and training). It is out of date on two more (the price rise cap and Premium Support), because Contoso replied after 20 November.
 
 ## Step 5a (Sam)
 
