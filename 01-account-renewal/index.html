@@ -43,7 +43,7 @@
       <li class="group">Background</li>
       <li><a href="#company"><span>A</span>Fabrikam</a></li>
       <li><a href="#customer"><span>B</span>Contoso Freight</a></li>
-      <li><a href="#ask"><span>C</span>What Maya has been asked to do</a></li>
+      <li><a href="#ask"><span>C</span>Maya's task</a></li>
       <li><a href="#people"><span>D</span>People</a></li>
       <li class="group">Run the demo</li>
       <li><a href="#files"><span>&nbsp;</span>Files and set-up</a></li>
@@ -326,7 +326,7 @@ function copyText(btn){
 const links=[...document.querySelectorAll('.toc a')];
 const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
 addEventListener('scroll',()=>{
-  let i=0; secs.forEach((s,k)=>{ if(s && s.getBoundingClientRect().top<120) i=k; });
+  let i=0; secs.forEach((s,k)=>{ if(s && s.getBoundingClientRect().top<window.innerHeight*0.4) i=k; });
   links.forEach((a,k)=>a.classList.toggle('active',k===i));
 },{passive:true});
 </script>
