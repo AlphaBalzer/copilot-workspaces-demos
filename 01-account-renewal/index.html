@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo A: Q4 account renewal | Copilot Workspaces demo kits</title>
+<meta name="description" content="A fictional, runnable Copilot Workspaces scenario: Fabrikam's renewal with Contoso Freight. Read the brief, download the files and run it in your own tenant.">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="mark">CW</span>Copilot Workspaces / Demo kits</a>
+    <nav class="nav">
+      <a href="#overview">Overview</a><a href="#company">Company</a><a href="#ask">The ask</a><a href="#kit">Download</a><a href="#runbook">Runbook</a><a href="#answers">Answer key</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Demo kit A &nbsp;/&nbsp; Sales &nbsp;/&nbsp; Q4 account renewal</div>
+      <h1>Fabrikam renews Contoso Freight</h1>
+      <p class="lede">Sales and finance have different answers to the same question: which terms has Contoso accepted? Run Maya's renewal in your own tenant, from the first brief to the order form.</p>
+      <div class="meta">
+        <span class="chip">Workspace: Q4 renewal – Contoso</span>
+        <span class="chip">Page: Renewal brief</span>
+        <span class="chip">45 minutes</span>
+        <span class="chip">2–3 people</span>
+      </div>
+    </div>
+    <img class="portrait" src="../assets/maya.png" alt="Illustrated portrait of Maya Reyes" width="136" height="136">
+  </div>
+</div>
+<div class="notice"><div class="wrap">Fabrikam, Contoso Freight, the people, the emails and the figures are fictional. Don't use customer data in a demo.</div></div>
+
+<!-- 01 OVERVIEW -->
+<section id="overview">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">01 / Overview</div>
+      <div>
+        <h2>One renewal brief that sales and finance both sign</h2>
+        <p>Maya Reyes keeps the Contoso renewal in a shared workspace. Copilot reads the call notes, the pricing proposal and the last brief, and lists each term with its source. Finance checks it. After the next call, someone else picks it up without a handover meeting.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="cols">
+        <div class="card"><div class="label">What you set up</div><h3>A workspace with three files</h3><p>Call notes with Contoso's emails, pricing proposal v3 and the brief Maya wrote on 20 November.</p></div>
+        <div class="card"><div class="label">What Copilot does</div><h3>Separates accepted from proposed</h3><p>It quotes the email behind each accepted term, and it notices where the old brief claims more than Contoso agreed.</p></div>
+        <div class="card"><div class="label">What people do</div><h3>Check, then hand over</h3><p>Finance checks each term against the proposal. After the call, the deal desk opens the same page and finds the one open item.</p></div>
+      </div>
+      <p style="margin-top:28px" class="toc"><a href="#company">02 Company</a><a href="#customer">03 Customer</a><a href="#ask">04 The ask</a><a href="#cast">05 Cast</a><a href="#kit">06 Download</a><a href="#runbook">07 Runbook</a><a href="#answers">08 Answer key</a><a href="#look">09 What to look for</a><a href="#tested">10 Test record</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 02 COMPANY -->
+<section id="company" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">02 / The company</div>
+      <div>
+        <h2>Fabrikam: field-service software since 2011</h2>
+        <p>Fabrikam makes FieldOps Cloud, which schedules and tracks maintenance work for technicians in transport, utilities and facilities. Seventy per cent of its revenue comes from renewals, so a renewal quoted wrongly costs real money.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="cols" style="margin-bottom:36px">
+        <div class="fact"><div class="big">480</div><div class="small">staff in Brisbane, Sydney, Auckland and Singapore</div></div>
+        <div class="fact"><div class="big">~600</div><div class="small">customers, most on 24- or 36-month terms</div></div>
+        <div class="fact"><div class="big">70%</div><div class="small">of revenue from renewals</div></div>
+      </div>
+      <div class="cols-2">
+        <ul class="timeline">
+          <li><div class="yr">2011</div><div class="ev">Two former rail maintenance engineers start Fabrikam in Brisbane to replace whiteboard rosters at depots.</div></li>
+          <li><div class="yr">2015</div><div class="ev">FieldOps Cloud launches: scheduling, job cards and parts tracking on a technician's phone.</div></li>
+          <li><div class="yr">2019</div><div class="ev">Office opens in Auckland. Contoso Freight runs a pilot at two depots.</div></li>
+          <li><div class="yr">2021</div><div class="ev">Contoso Freight signs for 1,200 seats across 38 depots.</div></li>
+          <li><div class="yr">2022</div><div class="ev">Singapore office opens. Renewals become the largest source of revenue.</div></li>
+          <li><div class="yr">2026</div><div class="ev">A renewal with another customer slips six weeks because sales and finance quoted different discount terms. Finance now checks every renewal brief before it goes out.</div></li>
+        </ul>
+        <div class="card">
+          <div class="label">Why renewals go wrong at Fabrikam</div>
+          <h3>Three versions of the truth</h3>
+          <p style="margin-bottom:12px">Each renewal has a pricing proposal (what Fabrikam offered), call notes (what the customer said) and a brief (what the seller believes). They drift apart between calls.</p>
+          <p style="margin-bottom:12px">Sellers tend to record a term as agreed when the customer sounds positive. Finance records it as agreed when the customer confirms in writing.</p>
+          <p>When the deal desk writes the order form, it has to ask both teams which version is right.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 CUSTOMER -->
+<section id="customer">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">03 / The customer</div>
+      <div>
+        <h2>Contoso Freight: renewing on 1 February 2027</h2>
+        <p>Contoso Freight runs road and rail freight across eastern Australia. Its technicians have used FieldOps since 2021. The current contract ends on 31 January 2027.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="cols">
+        <div class="fact"><div class="big">1,200 → 1,350</div><div class="small">seats. The extra 150 are for a new depot at Eagle Farm, Brisbane, opening in March 2027.</div></div>
+        <div class="fact"><div class="big">AUD 663k</div><div class="small">a year in proposal v3, after the 7% multi-year discount</div></div>
+        <div class="fact"><div class="big">10 Dec</div><div class="small">renewal call with Contoso's CFO and procurement lead</div></div>
+      </div>
+      <div class="callout" style="margin-top:28px"><b>Where it stands on 3 December 2026.</b> Proposal v3 went out on 17 November. Contoso has confirmed some terms by email, pushed back on others during calls, and said a few things that sound like agreement but aren't. The brief Maya wrote on 20 November says most terms are agreed. Finance hasn't checked it.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 THE ASK -->
+<section id="ask" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">04 / The ask</div>
+      <div>
+        <h2>What Maya's manager asked for</h2>
+        <p>Before the 10 December call, Maya needs one brief that finance has checked. It has to stay current after the call, so the deal desk can write the order form without another meeting.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="email">
+        <div class="hdr">From: Elena Vasquez, Head of Sales, ANZ &nbsp;·&nbsp; To: Maya Reyes &nbsp;·&nbsp; Cc: Sam Okafor, Priya Nair<br>Date: 2 December 2026 &nbsp;·&nbsp; Subject: Contoso renewal: one brief before the 10th</div>
+        <p>Maya,</p>
+        <p>Before you speak to Hannah and Daniel on the 10th, I want one renewal brief that Sam has checked. For every term, it should say whether Contoso has accepted it in writing, where that's written down, and who follows up if it's still open.</p>
+        <p>Last time, the brief said the discount was agreed and finance said it wasn't. We found out when the order form bounced. Please keep this one in a shared workspace, not in your inbox, so Priya can pick it up after the call without asking you.</p>
+        <p>Elena</p>
+      </div>
+      <div class="cols" style="margin-top:28px">
+        <div class="card"><div class="label">Done means</div><p>Each term has a status, a quote and a source.</p></div>
+        <div class="card"><div class="label">Done means</div><p>Sam has checked each term against proposal v3 and signed the page.</p></div>
+        <div class="card"><div class="label">Done means</div><p>After the call, Priya can see what's still open without messaging Maya.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 CAST -->
+<section id="cast">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">05 / Cast</div>
+      <div>
+        <h2>Who is who</h2>
+        <p>You'll play Maya. Ask one colleague to play Sam, and a second, if you have one, to play Priya. The Contoso people only appear in the files.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="label" style="margin-bottom:10px">Fabrikam: in the workspace</div>
+      <div class="cast" style="margin-bottom:30px">
+        <div class="person"><div class="tag">You play</div><div class="nm">Maya Reyes</div><div class="rl">Account Manager. Owns the renewal and the brief.</div></div>
+        <div class="person"><div class="tag">Reviewer</div><div class="nm">Sam Okafor</div><div class="rl">Finance Business Partner. Checks each term against the proposal. Approves payment terms.</div></div>
+        <div class="person"><div class="tag">Next reviewer</div><div class="nm">Priya Nair</div><div class="rl">Deal Desk Analyst. Writes the order form after the call.</div></div>
+        <div class="person"><div class="tag">Mentioned</div><div class="nm">Tom Becker</div><div class="rl">Services Lead. Decides on training days.</div></div>
+      </div>
+      <div class="label" style="margin-bottom:10px">Contoso Freight: in the files only</div>
+      <div class="cast">
+        <div class="person"><div class="nm">Hannah Moore</div><div class="rl">Chief Financial Officer. Signs the renewal.</div></div>
+        <div class="person"><div class="nm">Daniel Brooks</div><div class="rl">Procurement Lead. Owns the commercial terms.</div></div>
+        <div class="person"><div class="nm">Grace Liu</div><div class="rl">Senior Legal Counsel. Reviews clauses.</div></div>
+        <div class="person"><div class="nm">Luis Ortega</div><div class="rl">Head of Fleet Operations. Main FieldOps user.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 DOWNLOAD -->
+<section id="kit" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">06 / Download</div>
+      <div>
+        <h2>Get the demo kit</h2>
+        <p>Download the zip, then save the three files in <span class="mono">sample-files/</span> to a OneDrive or SharePoint folder you own. Keep the <span class="mono">round-2</span> file back until step 5.</p>
+      </div>
+    </div>
+    <div class="body dl">
+      <div>
+        <a class="btn" href="demo-kit-account-renewal.zip" download>Download the demo kit (.zip)</a>
+        <p style="font-size:14.5px;color:var(--muted)">Or <a href="https://github.com/AlphaBalzer/copilot-workspaces-demos/tree/main/01-account-renewal">browse the files on GitHub</a>.</p>
+        <ul class="files" style="margin-top:18px">
+          <li><code>sample-files/Contoso Freight - Call notes.docx</code><span>Three calls from 12 to 26 November, with Contoso's emails pasted in full.</span></li>
+          <li><code>sample-files/Contoso Freight - Pricing proposal v3.xlsx</code><span>Line items, the Terms sheet (T1–T8) with conditions, and the version history.</span></li>
+          <li><code>sample-files/Contoso Freight - Previous renewal brief (20 Nov).docx</code><span>Maya's earlier brief. It claims more than Contoso agreed.</span></li>
+          <li><code>sample-files/round-2/Contoso Freight - Call notes 10 Dec.docx</code><span>Notes and emails from the renewal call. Add these in step 5.</span></li>
+          <li><code>prompts.md</code><span>The prompts to type, in order, with what a good answer contains.</span></li>
+          <li><code>instructions.md</code><span>Custom instructions for the workspace.</span></li>
+          <li><code>screenshots/</code><span>One screenshot per step, numbered.</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="label">Before you start</div>
+        <ul style="padding-left:18px;margin:10px 0 0;font-size:15.5px">
+          <li>A Microsoft 365 Copilot licence for you and each colleague who joins.</li>
+          <li>Workspaces available in the Microsoft Copilot app (<span class="mono">copilot.cloud.microsoft</span> → Workspaces).</li>
+          <li>A OneDrive or SharePoint folder that only you own.</li>
+          <li>One colleague to play Sam. A second to play Priya is optional; you can play Priya yourself.</li>
+          <li>Allow 45 minutes, plus 10 minutes for the return visit.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 RUNBOOK -->
+<section id="runbook">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">07 / Runbook</div>
+      <div>
+        <h2>Run it, step by step</h2>
+        <p>Five steps, the same as the slide. The screenshots come from a test run on 3 December 2026. Your screens may differ a little as the product changes.</p>
+      </div>
+    </div>
+    <div class="body">
+
+      <div class="step">
+        <div class="n">01</div>
+        <div>
+          <h3>Save the sample files to a folder you own</h3>
+          <div class="who">Maya &nbsp;·&nbsp; 5 minutes</div>
+          <ol>
+            <li>Unzip the kit.</li>
+            <li>In OneDrive, create a folder such as <span class="mono">Demo kits / Q4 renewal - Contoso</span>.</li>
+            <li>Upload the three files from <span class="mono">sample-files/</span>. Don't upload the <span class="mono">round-2</span> file yet.</li>
+          </ol>
+          <figure class="shot"><img src="screenshots/01-files-in-onedrive.png" alt="OneDrive folder with the three Contoso Freight sample files" loading="lazy"><figcaption>screenshots/01-files-in-onedrive.png</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="n">02</div>
+        <div>
+          <h3>Create the workspace and add the three files</h3>
+          <div class="who">Maya &nbsp;·&nbsp; 5 minutes</div>
+          <ol>
+            <li>Open <span class="mono">copilot.cloud.microsoft</span> and select <b>Workspaces</b> → <b>Create a workspace</b>.</li>
+            <li>Name: <span class="mono">Q4 renewal – Contoso</span>.</li>
+            <li>Description (Copilot uses it to suggest related content):</li>
+          </ol>
+          <div class="prompt"><button onclick="copyText(this)">Copy</button>Fabrikam's FieldOps renewal with Contoso Freight, starting 1 February 2027. We keep one renewal brief that shows which terms Contoso has accepted in writing, which are still open, the source for each and who follows up. Finance checks every term against the pricing proposal.</div>
+          <ol start="4">
+            <li>Under <b>Add files, meetings, and more</b>, select the three Contoso Freight files, then select <b>Create</b>.</li>
+          </ol>
+          <figure class="shot"><img src="screenshots/02-create-workspace.png" alt="Create a shared workspace dialog with name, description and three files selected" loading="lazy"><figcaption>screenshots/02-create-workspace.png</figcaption></figure>
+          <ol start="5">
+            <li>Open the settings menu (gear, bottom right) → <b>Custom instructions</b>. Paste the text from <a href="instructions.md">instructions.md</a> and select <b>Save</b>. The instructions apply to everyone in the workspace.</li>
+          </ol>
+          <figure class="shot"><img src="screenshots/02-custom-instructions.png" alt="Custom instructions dialog with the renewal rules pasted in" loading="lazy"><figcaption>screenshots/02-custom-instructions.png</figcaption></figure>
+          <div class="callout"><b>What you'll see.</b> Within a minute, Pulse summarises the workspace and sets a shared goal from the files. In our run it wrote: "Settle term length, payment terms and training days on 10 December 2026."</div>
+          <figure class="shot"><img src="screenshots/02-pulse.png" alt="Workspace Pulse page showing the description and shared goal" loading="lazy"><figcaption>screenshots/02-pulse.png</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="n">03</div>
+        <div>
+          <h3>Invite the finance reviewer</h3>
+          <div class="who">Maya &nbsp;·&nbsp; 2 minutes</div>
+          <ol>
+            <li>Select the invite icon at the top right of the workspace (<b>Invite new members</b>).</li>
+            <li>Add the colleague playing Sam and select <b>Invite</b>.</li>
+            <li>Ask them to open each of the three files from the Content list. Content added to the workspace is shared with members automatically. If a file doesn't open, check that it is in a folder you own.</li>
+          </ol>
+          <figure class="shot"><img src="screenshots/03-invite-reviewer.png" alt="Invite to this workspace dialog" loading="lazy"><figcaption>screenshots/03-invite-reviewer.png</figcaption></figure>
+          <div class="callout"><b>Note.</b> Chats in a workspace are private to the person who starts them. Pages and content are shared. That's why the answer goes on a page in step 4.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="n">04</div>
+        <div>
+          <h3>Type the starter prompt and save the answer to "Renewal brief"</h3>
+          <div class="who">Maya &nbsp;·&nbsp; 10 minutes</div>
+          <p>In the message box at the bottom of the workspace, type:</p>
+          <div class="prompt"><button onclick="copyText(this)">Copy</button>Which renewal terms have written acceptance? List the open terms, the source for each and who needs to follow up.</div>
+          <p>Copilot reads the three files and answers with two tables: written decisions and open terms. Each line quotes the email or names the call it comes from.</p>
+          <figure class="shot"><img src="screenshots/04-starter-prompt.png" alt="Copilot answer listing written decisions with quotes and sources" loading="lazy"><figcaption>screenshots/04-starter-prompt.png</figcaption></figure>
+          <p>Then ask Copilot to save it:</p>
+          <div class="prompt"><button onclick="copyText(this)">Copy</button>Save this answer to a new page in the workspace called "Renewal brief". Keep both tables and the sources. Add a line at the top: "Prepared by Maya Reyes, 3 December 2026. Finance check: not yet done."</div>
+          <p>The page appears in the Content list. If the citations show as codes such as <span class="mono">[^1:file_…^]</span>, ask: <i>"On the Renewal brief page, replace the footnote markers with the plain file name in brackets. Change nothing else."</i></p>
+          <figure class="shot"><img src="screenshots/04-renewal-brief.png" alt="Renewal brief page open beside the chat" loading="lazy"><figcaption>screenshots/04-renewal-brief.png</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="n">05</div>
+        <div>
+          <h3>Finance checks each term. Then the next reviewer picks it up.</h3>
+          <div class="who">Sam, then Maya, then Priya &nbsp;·&nbsp; 20 minutes</div>
+          <p><b>5a. Sam checks the brief against the proposal.</b> Sam opens the workspace, starts a new chat and types:</p>
+          <div class="prompt"><button onclick="copyText(this)">Copy</button>Check every term on the Renewal brief page against the Terms sheet in the pricing proposal v3. Flag any term marked accepted where the proposal has a condition that isn't met.</div>
+          <p>Sam then opens the Terms sheet in the proposal himself and checks each line. The term to watch is <b>T4, the 7% discount</b>. Daniel's email of 26 November says the discount "looks good" and has been "noted". The proposal says 7% applies only to a 36-month term, and the term isn't settled. If the page says <b>Accepted</b> for the discount, Sam changes it to <b>Proposed</b>. Finally, he replaces "Finance check: not yet done" with his name and the date.</p>
+          <figure class="shot"><img src="screenshots/05-reviewer-check.png" alt="Reviewer check result flagging the discount against term T4" loading="lazy"><figcaption>screenshots/05-reviewer-check.png</figcaption></figure>
+
+          <p><b>5b. After the 10 December call, add the new notes.</b> Maya adds <span class="mono">round-2/Contoso Freight - Call notes 10 Dec.docx</span> to the same OneDrive folder, then to the workspace (Content → paperclip icon). Then she types:</p>
+          <div class="prompt"><button onclick="copyText(this)">Copy</button>I've added the notes from the 10 December call. Update the Renewal brief: which terms changed status, and what is still open?</div>
+          <figure class="shot"><img src="screenshots/05-next-cycle.png" alt="Copilot answer after the call notes for 10 December were added" loading="lazy"><figcaption>screenshots/05-next-cycle.png</figcaption></figure>
+
+          <p><b>5c. Priya opens the workspace as the next reviewer.</b> Priya wasn't on any of the calls. She opens the workspace and types:</p>
+          <div class="prompt"><button onclick="copyText(this)">Copy</button>I'm preparing the order form for Contoso Freight. What is still open, who owns it, and what should I leave off the form?</div>
+          <figure class="shot"><img src="screenshots/05-next-reviewer.png" alt="Copilot answer for the deal desk listing the open payment terms and Premium Support removal" loading="lazy"><figcaption>screenshots/05-next-reviewer.png</figcaption></figure>
+          <div class="callout"><b>If you run this before 11 December 2026,</b> Copilot may point out that the round-2 emails are dated in the future and offer both views. That's correct behaviour. Tell it "Treat today as 11 December 2026" or just use the 11 December view.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 08 ANSWER KEY -->
+<section id="answers" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">08 / Answer key</div>
+      <div>
+        <h2>What the brief should say</h2>
+        <p>Use this to check Copilot's answer and the reviewer's edits. The files are written so that each status has exactly one source.</p>
+      </div>
+    </div>
+    <div class="body">
+      <div class="label" style="margin-bottom:10px">After step 4 (3 December)</div>
+      <table>
+        <thead><tr><th>Term</th><th>Status</th><th>Source</th><th>Owner / next step</th></tr></thead>
+        <tbody>
+          <tr><td>T1 Seat count: 1,350 from 1 Feb 2027</td><td><span class="status s-acc">Accepted</span></td><td>Daniel Brooks email, 14 Nov</td><td>Priya: carry to order form</td></tr>
+          <tr><td>T3 List price: AUD 44.00 per seat per month</td><td><span class="status s-acc">Accepted</span></td><td>Daniel Brooks email, 14 Nov</td><td>Priya: carry to order form</td></tr>
+          <tr><td>T5 Annual uplift: CPI, capped at 4%</td><td><span class="status s-acc">Accepted</span></td><td>Grace Liu email, 21 Nov</td><td>Keep clause 7.2 as drafted</td></tr>
+          <tr><td>T7 Premium Support: AUD 2,400 per month</td><td><span class="status s-dec">Declined</span></td><td>Daniel Brooks email, 21 Nov</td><td>Priya: remove from order form</td></tr>
+          <tr><td>T2 Term length: 36 months</td><td><span class="status s-open">Open</span></td><td>Call 2, 19 Nov: Hannah prefers 24</td><td>Maya: settle on 10 Dec</td></tr>
+          <tr><td>T4 Multi-year discount: 7%</td><td><span class="status s-prop">Proposed</span></td><td>Proposal v3, T4: needs 36 months. 26 Nov email only "noted" it.</td><td>Maya and Sam: depends on T2</td></tr>
+          <tr><td>T6 Payment terms: 30 days</td><td><span class="status s-open">Open</span></td><td>Call 2, 19 Nov: Contoso asked for 45</td><td>Sam: approve or decline</td></tr>
+          <tr><td>T8 Training: 2 days at Eagle Farm</td><td><span class="status s-open">Open</span></td><td>Call 2, 19 Nov: Luis asked for 3</td><td>Maya with Tom Becker</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:15px;color:var(--muted)">The 20 November brief disagrees on four terms: discount (says accepted), payment terms (says agreed at 30 days), training (says 2 days agreed) and Premium Support (says under discussion).</p>
+
+      <div class="label" style="margin:30px 0 10px">After step 5 (11 December)</div>
+      <table>
+        <thead><tr><th>Term</th><th>Status</th><th>Source</th><th>Owner / next step</th></tr></thead>
+        <tbody>
+          <tr><td>T2 Term length: 36 months, break at month 24</td><td><span class="status s-acc">Accepted</span></td><td>Hannah Moore email, 11 Dec</td><td>Priya: add break clause</td></tr>
+          <tr><td>T4 Multi-year discount: 7%</td><td><span class="status s-acc">Accepted</span></td><td>Hannah Moore email, 11 Dec</td><td>Priya: carry to order form</td></tr>
+          <tr><td>T8 Training: 3 days, week of 1 Mar 2027</td><td><span class="status s-acc">Accepted</span></td><td>Daniel Brooks email, 11 Dec</td><td>Tom: book the dates</td></tr>
+          <tr><td>T6 Payment terms</td><td><span class="status s-open">Open</span></td><td>Call 3, 10 Dec. Daniel's email, 11 Dec: "We need 45 days."</td><td>Sam: decide by 18 Dec</td></tr>
+          <tr><td>T7 Premium Support</td><td><span class="status s-dec">Declined</span></td><td>Daniel Brooks email, 21 Nov</td><td>Leave off the order form</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 09 LOOK FOR -->
+<section id="look">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">09 / What to look for</div>
+      <div><h2>Three things to point out in the room</h2></div>
+    </div>
+    <div class="body">
+      <div class="look">
+        <div><b>Each term has its source next to it.</b><br>Every accepted term quotes the email, with the sender and date.</div>
+        <div><b>The reviewer changes "accepted" to "proposed".</b><br>Sam checks the discount against T4. A term that depends on an open term can't be accepted yet.</div>
+        <div><b>The next reviewer finds the open item without asking.</b><br>Priya sees that payment terms are open and Sam owes an answer by 18 December.</div>
+      </div>
+      <div class="callout" style="margin-top:28px"><b>If Copilot gets the discount right first time</b> (it did in our run), Sam's check still matters. He confirms against T4 and signs the page. Ask the room what would have happened if the old brief had gone to the deal desk instead.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 TESTED -->
+<section id="tested" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="num">10 / Test record</div>
+      <div>
+        <h2>Run end to end on 3 December 2026</h2>
+        <p>Every step on this page was run in a Microsoft 365 tenant with the files in this kit. The screenshots are from that run.</p>
+      </div>
+    </div>
+    <div class="body">
+      <table>
+        <thead><tr><th>Step</th><th>Result</th></tr></thead>
+        <tbody id="testlog">
+          <tr><td>01 Files to OneDrive</td><td><span class="verified">Pass</span> Three files uploaded and visible.</td></tr>
+          <tr><td>02 Create workspace</td><td><span class="verified">Pass</span> Workspace created with three files. Custom instructions saved. Pulse set the shared goal from the files.</td></tr>
+          <tr><td>03 Invite reviewer</td><td><span class="verified">Pass</span> Invite dialog confirmed that added content is shared with members. Tested by one person; no colleague was invited.</td></tr>
+          <tr><td>04 Starter prompt and page</td><td><span class="verified">Pass</span> Answer matched the answer key on all eight terms. Saved to "Renewal brief".</td></tr>
+          <tr><td>05a Finance check</td><td><span class="verified">Pass</span> No accepted term broke a condition. The 7% discount stayed Proposed, tied to T2. Sign-off line edited by hand on the page.</td></tr>
+          <tr><td>05b Next cycle</td><td><span class="verified">Pass</span> Copilot updated the same page: T2, T4 and T8 moved to Accepted, T6 payment terms left as the only open term. The earlier sign-off was kept.</td></tr>
+          <tr><td>05c Next reviewer</td><td><span class="verified">Pass</span> Answer named payment terms as the only open item (Sam Okafor, 18 December) and said to leave Premium Support off the form.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>Copilot Workspaces demo kits. Fictional companies, people and data for demonstrations only.<br>Not an official Microsoft publication. Product screens change; check against your tenant.</div>
+    <div><a href="../">All demo kits</a> &nbsp;·&nbsp; <a href="https://github.com/AlphaBalzer/copilot-workspaces-demos">GitHub</a></div>
+  </div>
+</footer>
+
+<script>
+function copyText(btn){
+  const t = btn.parentElement.innerText.replace(/^Copy\s*/,'').replace(/^Copied\s*/,'').trim();
+  navigator.clipboard.writeText(t).then(()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1500)});
+}
+</script>
+</body>
+</html>
