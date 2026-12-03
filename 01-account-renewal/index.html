@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Demo A: Q4 account renewal | Copilot Workspaces demo kits</title>
 <meta name="description" content="A fictional Copilot Workspaces scenario: Fabrikam renews its contract with Contoso Freight. Download the files and run it in your own tenant.">
-<link rel="stylesheet" href="../assets/site.css?v=6">
+<link rel="stylesheet" href="../assets/site.css?v=9">
 </head>
 <body>
 
@@ -56,7 +56,8 @@
       <li><a href="#step4"><span>04</span>Write the renewal brief</a></li>
       <li><a href="#step5"><span>05</span>Review and next call</a></li>
       <li class="group">Results</li>
-      <li><a href="#results"><span>&nbsp;</span>What the workspace did</a></li>
+      <li><a href="#results"><span>&nbsp;</span>Three ways compared</a></li>
+      <li><a href="#value"><span>&nbsp;</span>Business value case</a></li>
     </ul>
     <div class="who">
       <div><b>You</b> play Maya Reyes</div>
@@ -291,25 +292,48 @@
     <!-- RESULTS -->
     <section id="results">
       <div class="label">Results</div>
-      <h2>What the workspace did</h2>
-      <p>These results come from our run of the demo on 3 December 2026. The screenshots are from that run.</p>
+      <h2>Why a workspace, and what it's worth</h2>
+      <p>The results below come from our run of the demo on 3 December 2026. The comparison shows the same renewal done three ways, so you can see what a workspace adds over Copilot on its own.</p>
 
-      <h3>The brief before and after</h3>
-      <p>Maya's 20 November brief was written by hand and not checked. The Renewal brief was written by Copilot from the three files, then checked by Sam.</p>
-      <table class="compare">
-        <thead><tr><th>Term</th><th>Maya's brief, 20 Nov</th><th>Renewal brief in the workspace, 3 Dec</th><th>What the files say</th></tr></thead>
-        <tbody>
-          <tr><td>Seat count: 1,350</td><td>Accepted</td><td><span class="status s-acc">Accepted</span></td><td>Daniel Brooks email, 14 Nov</td></tr>
-          <tr><td>List price: AUD 44.00</td><td>Accepted</td><td><span class="status s-acc">Accepted</span></td><td>Daniel Brooks email, 14 Nov</td></tr>
-          <tr class="diff"><td>Term length: 36 months</td><td>Agreed in principle</td><td><span class="status s-open">Open</span></td><td>Hannah asked for 24 months on 19 Nov</td></tr>
-          <tr class="diff"><td>Discount: 7%</td><td>Accepted</td><td><span class="status s-prop">Proposed</span></td><td>Only with 36 months (proposal T4). The 26 Nov email says "looks good", not accepted.</td></tr>
-          <tr><td>Price rise cap: 4%</td><td>With Contoso legal</td><td><span class="status s-acc">Accepted</span></td><td>Grace Liu email, 21 Nov</td></tr>
-          <tr class="diff"><td>Payment terms: 30 days</td><td>Agreed</td><td><span class="status s-open">Open</span></td><td>Daniel asked for 45 days on 19 Nov</td></tr>
-          <tr><td>Premium Support</td><td>Under discussion</td><td><span class="status s-dec">Declined</span></td><td>Daniel Brooks email, 21 Nov</td></tr>
-          <tr class="diff"><td>Training: 2 days</td><td>Agreed</td><td><span class="status s-open">Open</span></td><td>Luis asked for 3 days on 19 Nov</td></tr>
-        </tbody>
-      </table>
-      <p class="fine">Shaded rows are the four terms the 20 November brief showed as agreed when they weren't. Two more, the price rise cap and Premium Support, were out of date because Contoso replied after 20 November.</p>
+      <h3>The same renewal, three ways</h3>
+      <p>Each row is one stage of the Contoso renewal. The left column is how Fabrikam works today. The middle column uses Copilot in a single chat. The right column is the workspace you built in this demo.</p>
+      <div class="threeway">
+        <div class="tw-head"></div>
+        <div class="tw-head">Today: email and Word</div>
+        <div class="tw-head">One Copilot chat</div>
+        <div class="tw-head ws">Copilot workspace</div>
+
+        <div class="tw-stage"><span>1</span>Write the brief</div>
+        <div>Maya reads the call notes, the emails and the proposal, then types the brief. Her 20 November brief listed four terms as agreed that Contoso hadn't accepted.</div>
+        <div>Maya attaches the three files and gets an accurate table with sources. The answer stays in her own chat history.</div>
+        <div class="ws">Maya gets the same accurate table and saves it as a shared page. The custom instructions set the rule for "accepted" for everyone.</div>
+
+        <div class="tw-stage"><span>2</span>Finance check</div>
+        <div>Maya emails a Word file. Sam finds the proposal and checks each term by hand. He can't easily see which email each status came from.</div>
+        <div>Maya pastes the answer into an email. To check it with Copilot, Sam needs the files sent to him and has to write the same rules into his own chat.</div>
+        <div class="ws">Sam opens the same page and files. He asks Copilot to check the page against the Terms sheet, confirms the discount himself, and signs the page.</div>
+
+        <div class="tw-stage"><span>3</span>After the next call</div>
+        <div>Maya rewrites the brief and sends a new version. Sam's earlier check applies to the old version.</div>
+        <div>Maya attaches the new notes, gets a new answer and sends it again. There are now two versions in email.</div>
+        <div class="ws">Maya adds the call notes to the workspace. Copilot updates the same page, and Sam's check stays on it.</div>
+
+        <div class="tw-stage"><span>4</span>Order form</div>
+        <div>Priya messages Maya and Sam to find out what's still open, then waits for answers.</div>
+        <div>Priya asks Maya for the latest copy. She can't ask Copilot about files she doesn't have.</div>
+        <div class="ws">Priya asks Copilot in the workspace. It tells her payment terms are open, Sam owns the decision, and Premium Support stays off the form.</div>
+
+        <div class="tw-stage tw-sum">Copies of the brief</div>
+        <div class="tw-sum">Three or more Word files and emails</div>
+        <div class="tw-sum">One chat answer, plus copies in email</div>
+        <div class="tw-sum ws">One page</div>
+
+        <div class="tw-stage tw-sum">Who can check the sources</div>
+        <div class="tw-sum">Maya</div>
+        <div class="tw-sum">Maya</div>
+        <div class="tw-sum ws">Maya, Sam and Priya</div>
+      </div>
+      <p class="fine">A single Copilot chat already improves the brief itself. The workspace adds what comes after: a shared check, an update on the same page, and a handover to someone who wasn't there.</p>
 
       <h3>Evidence from the run</h3>
       <div class="evidence">
@@ -338,28 +362,121 @@
           <figure class="shot"><a href="screenshots/e4-priya-answer.png" target="_blank" title="Open full size"><img src="screenshots/e4-priya-answer.png" alt="Copilot's answer to Priya naming payment terms as the only open item" loading="lazy"></a></figure>
         </div>
       </div>
-
-      <div class="banner">
-        <div class="label">Summary</div>
-        <h2>What the workspace achieved</h2>
-        <div class="stats">
-          <div><b>8 of 8</b><span>renewal terms listed with a status, a quote and the file it came from</span></div>
-          <div><b>4</b><span>errors found in the earlier brief before it reached the customer call</span></div>
-          <div><b>1 page</b><span>used by Maya, Sam and Priya, and updated after the next call</span></div>
-          <div><b>1 open item</b><span>found by Priya, who wasn't on any call</span></div>
-        </div>
-        <h3>Why a workspace was the right tool</h3>
-        <div class="reasons">
-          <div><b>Same files, same rules</b><p>The three files were added once. The custom instructions applied to Maya's, Sam's and Priya's chats, so everyone used the same test for "accepted".</p></div>
-          <div><b>One shared brief</b><p>Chats are private to each person. The brief was saved as a page, so Sam could check and sign it and Priya could use it.</p></div>
-          <div><b>Kept up to date</b><p>After the call, Maya added the new notes. Copilot updated the same page and kept Sam's finance check.</p></div>
-        </div>
-        <p class="close">A single Copilot chat would have given Maya the same first answer. Sam and Priya couldn't have seen it, checked it or updated it from the same files and rules.</p>
-      </div>
     </section>
+
+
 
   </main>
 </div>
+
+    <!-- BUSINESS VALUE CASE -->
+    <section id="value" class="value-band"><div class="wrap">
+      <div class="value">
+        <div class="v-top">
+          <div>
+            <div class="label">Business value case &nbsp;/&nbsp; Fabrikam &nbsp;/&nbsp; illustrative</div>
+            <h2>The case for running renewals in a workspace</h2>
+            <p class="v-lede">For Fabrikam, a workspace cuts the time each renewal takes across sales, finance and the deal desk. It also stops term errors reaching the order form. The two benefits are calculated separately below and are not added together.</p>
+          </div>
+        </div>
+
+        <div class="v-head">
+          <div><b>7.5h → 2.0h</b><span>team effort per renewal, across three roles</span></div>
+          <div><b>1,320 hours</b><span>released each year across 240 renewals</span></div>
+          <div><b>AUD 143,700</b><span>a year in released capacity at loaded rates</span></div>
+          <div><b>AUD 57,024</b><span>at risk on the Contoso renewal from one discount error</span></div>
+        </div>
+
+        <div class="v-grid">
+
+          <div class="v-card">
+            <div class="v-num">1</div><h3>Inputs</h3>
+            <table class="v-table">
+              <tr><td>Renewals a year</td><td>240 (600 customers, 24 to 36-month terms)</td></tr>
+              <tr><td>Account manager</td><td>AUD 110 / hour</td></tr>
+              <tr><td>Finance partner</td><td>AUD 120 / hour</td></tr>
+              <tr><td>Deal desk analyst</td><td>AUD 95 / hour</td></tr>
+              <tr><td>Cycle measured</td><td>Brief, check, one update, handover</td></tr>
+              <tr><td>Licences</td><td>Copilot licences already held</td></tr>
+              <tr><td>Rollout, year 1</td><td>AUD 25,000: template and training for 55 staff</td></tr>
+            </table>
+          </div>
+
+          <div class="v-card wide">
+            <div class="v-num">2</div><h3>Effort per renewal, by role</h3>
+            <table class="v-table eff">
+              <thead><tr><th>Role</th><th>Today</th><th>One chat</th><th>Workspace</th><th>What changes</th></tr></thead>
+              <tr><td>Maya, account manager</td><td>4.0h</td><td>2.0h</td><td><b>1.0h</b></td><td>No manual write-up. No resending after the call. No handover meeting.</td></tr>
+              <tr><td>Sam, finance</td><td>2.0h</td><td>1.5h</td><td><b>0.75h</b></td><td>Files and sources are already in the workspace. He still checks the conditions himself.</td></tr>
+              <tr><td>Priya, deal desk</td><td>1.5h</td><td>1.0h</td><td><b>0.25h</b></td><td>Asks Copilot in the workspace instead of chasing two people.</td></tr>
+              <tr class="tot"><td>Total</td><td>7.5h</td><td>4.5h</td><td><b>2.0h</b></td><td>Cost per renewal: AUD 822.50, then AUD 495.00, then AUD 223.75</td></tr>
+            </table>
+            <div class="bars">
+              <div><span>Today</span><i style="width:100%"></i><em>7.5h · AUD 822.50</em></div>
+              <div><span>One chat</span><i style="width:60%"></i><em>4.5h · AUD 495.00</em></div>
+              <div><span>Workspace</span><i class="ws" style="width:26.7%"></i><em>2.0h · AUD 223.75</em></div>
+            </div>
+          </div>
+
+          <div class="v-card">
+            <div class="v-num">3</div><h3>Calculation</h3>
+            <div class="formula">Per renewal: (4.0 × 110) + (2.0 × 120) + (1.5 × 95) = <b>AUD 822.50</b> today</div>
+            <div class="formula">Workspace: (1.0 × 110) + (0.75 × 120) + (0.25 × 95) = <b>AUD 223.75</b></div>
+            <div class="formula">Saving: 822.50 − 223.75 = <b>AUD 598.75</b> and 5.5 hours per renewal</div>
+            <div class="formula">A year: 598.75 × 240 = <b>AUD 143,700</b> and 5.5 × 240 = <b>1,320 hours</b></div>
+            <div class="formula">Net, year 1: 143,700 − 25,000 = <b>AUD 118,700</b></div>
+            <div class="formula">Return, year 1: 118,700 ÷ 25,000 = <b>4.7×</b> (released capacity, not cash)</div>
+            <p class="v-note">Compared with one Copilot chat, the workspace saves a further 2.5 hours per renewal: 600 hours, or AUD 65,100 a year.</p>
+          </div>
+
+          <div class="v-card">
+            <div class="v-num">4</div><h3>Risk avoided</h3>
+            <p><b>In this renewal.</b> The 20 November brief listed the 7% discount as accepted. If that had reached the order form and Contoso signed for 24 months, Fabrikam would have given 7% when the proposal allows 3%.</p>
+            <div class="formula">4% × AUD 712,800 list value × 2 years = <b>AUD 57,024</b></div>
+            <p><b>Across the portfolio.</b> If 5% of renewals (12 a year) let one term error through, at an average of AUD 20,000 each, Fabrikam's exposure is AUD 240,000 a year. If the shared finance check stops half of them, that is <b>AUD 120,000 a year in avoided loss</b>.</p>
+            <p class="v-note">This is a separate benefit from released capacity and is not added to it. The error rate and cost per error need confirming from Fabrikam's own records.</p>
+          </div>
+
+          <div class="v-card">
+            <div class="v-num">5</div><h3>What stays with people</h3>
+            <ul>
+              <li>Maya negotiates every term with Contoso.</li>
+              <li>Sam decides whether a condition is met, and he approves the discount and payment terms.</li>
+              <li>Sam signs the brief. Copilot doesn't change his sign-off.</li>
+              <li>Priya checks the order form before it goes to Contoso.</li>
+              <li>Acceptance always comes from Contoso in writing. Copilot quotes it but doesn't decide it.</li>
+            </ul>
+          </div>
+
+          <div class="v-card full">
+            <div class="v-num">6</div><h3>How to prove it with Fabrikam's next 10 renewals</h3>
+            <div class="proof">
+              <div><span>Sample</span>5 renewals run as today, 5 in a workspace, matched by size</div>
+              <div><span>Time</span>Hours by role, logged for each renewal</div>
+              <div><span>Accuracy</span>Terms with the wrong status found by finance or the deal desk</div>
+              <div><span>Rework</span>Order forms that had to be redone</div>
+              <div><span>Speed</span>Days from the customer call to the order form</div>
+              <div><span>Owners</span>Elena Vasquez (sales hours), Sam Okafor (rates and errors), deal desk lead (order forms)</div>
+              <div><span>Cost</span>Rollout time and training logged against the AUD 25,000 estimate</div>
+              <div class="dec"><span>Decision</span>Move all renewals to workspaces if hours fall by 40% or more and no term errors reach an order form</div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="v-conclusion">
+          <div class="label">Conclusion</div>
+          <h3>A workspace is the right tool for this job</h3>
+          <div class="v-points">
+            <div><b>The work is shared.</b><p>Three people in three teams use the same brief. A workspace gives them the same files, rules and page. A chat gives this to one person only.</p></div>
+            <div><b>The work repeats.</b><p>The brief changes after every call. The workspace keeps one current page and the finance check stays on it, so nobody sends versions round.</p></div>
+            <div><b>The work is checked.</b><p>Every accepted term carries its quote and file, so Sam checks evidence, not memory. That caught a discount error worth AUD 57,024 on this renewal.</p></div>
+            <div><b>The numbers add up.</b><p>5.5 hours saved per renewal, 1,320 hours a year, AUD 143,700 in released capacity against AUD 25,000 to roll out. Validate with the next 10 renewals before scaling.</p></div>
+          </div>
+          <p class="v-fine">All figures are illustrative and use fictional Fabrikam data. Replace the volumes, rates, effort and costs with your own before using this case with a customer.</p>
+        </div>
+      </div>
+    </div></section>
 
 <footer>
   <div class="wrap">

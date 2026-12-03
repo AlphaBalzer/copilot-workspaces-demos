@@ -140,22 +140,18 @@ You should see that payment terms are open (Sam decides by 18 December) and Prem
 
 The 10 December files are dated after 3 December 2026. If you run the demo before 11 December 2026, tell Copilot to treat today as 11 December 2026.
 
-## What the workspace did
+## The same renewal, three ways
 
-Results from our run on 3 December 2026.
-
-| Term | Maya's brief, 20 Nov | Renewal brief in the workspace, 3 Dec | What the files say |
+| Stage | Today: email and Word | One Copilot chat | Copilot workspace |
 |---|---|---|---|
-| Seat count: 1,350 | Accepted | Accepted | Daniel Brooks email, 14 Nov |
-| List price: AUD 44.00 | Accepted | Accepted | Daniel Brooks email, 14 Nov |
-| Term length: 36 months | **Agreed in principle** | Open | Hannah asked for 24 months on 19 Nov |
-| Discount: 7% | **Accepted** | Proposed | Only with 36 months (proposal T4). The 26 Nov email says "looks good", not accepted. |
-| Price rise cap: 4% | With Contoso legal | Accepted | Grace Liu email, 21 Nov |
-| Payment terms: 30 days | **Agreed** | Open | Daniel asked for 45 days on 19 Nov |
-| Premium Support | Under discussion | Declined | Daniel Brooks email, 21 Nov |
-| Training: 2 days | **Agreed** | Open | Luis asked for 3 days on 19 Nov |
+| 1. Write the brief | Maya types the brief from the notes, emails and proposal. Her 20 November brief listed four terms as agreed that Contoso hadn't accepted. | Maya attaches the files and gets an accurate table with sources. It stays in her own chat history. | Same accurate table, saved as a shared page. Custom instructions set the rule for "accepted" for everyone. |
+| 2. Finance check | Maya emails a Word file. Sam checks each term by hand. | Maya pastes the answer into an email. Sam needs the files and the same rules in his own chat. | Sam opens the same page and files, asks Copilot to check against the Terms sheet, confirms the discount and signs the page. |
+| 3. After the next call | Maya rewrites the brief and sends a new version. Sam's check applies to the old one. | Maya gets a new answer and sends it again. | Maya adds the call notes. Copilot updates the same page and Sam's check stays on it. |
+| 4. Order form | Priya messages Maya and Sam and waits. | Priya asks Maya for the latest copy. | Priya asks Copilot in the workspace and gets the open item, its owner and what to leave off. |
+| Copies of the brief | Three or more | One chat answer, plus copies in email | One page |
+| Who can check the sources | Maya | Maya | Maya, Sam and Priya |
 
-Bold entries are the four terms the 20 November brief showed as agreed when they weren't.
+## Evidence from the run (3 December 2026)
 
 **Copilot found where the old brief was wrong (step 4)**
 
@@ -173,19 +169,44 @@ Bold entries are the four terms the 20 November brief showed as agreed when they
 
 ![Priya's answer](screenshots/e4-priya-answer.png)
 
-### Summary: what the workspace achieved
+## Business value case (illustrative, fictional Fabrikam data)
 
-| | |
+| Headline | |
 |---|---|
-| **8 of 8** | renewal terms listed with a status, a quote and the file it came from |
-| **4** | errors found in the earlier brief before it reached the customer call |
-| **1 page** | used by Maya, Sam and Priya, and updated after the next call |
-| **1 open item** | found by Priya, who wasn't on any call |
+| Team effort per renewal | 7.5h today, 4.5h with one chat, **2.0h with a workspace** |
+| Hours released a year | **1,320** across 240 renewals |
+| Released capacity a year | **AUD 143,700** at loaded rates |
+| At risk on the Contoso renewal | **AUD 57,024** from one discount error |
 
-**Why a workspace was the right tool**
+**Inputs.** 240 renewals a year. Loaded rates: account manager AUD 110, finance partner AUD 120, deal desk AUD 95 an hour. Copilot licences already held. Rollout AUD 25,000 in year 1.
 
-- **Same files, same rules.** The three files were added once. The custom instructions applied to Maya's, Sam's and Priya's chats, so everyone used the same test for "accepted".
-- **One shared brief.** Chats are private to each person. The brief was saved as a page, so Sam could check and sign it and Priya could use it.
-- **Kept up to date.** After the call, Maya added the new notes. Copilot updated the same page and kept Sam's finance check.
+**Effort per renewal**
 
-A single Copilot chat would have given Maya the same first answer. Sam and Priya couldn't have seen it, checked it or updated it from the same files and rules.
+| Role | Today | One chat | Workspace |
+|---|---|---|---|
+| Maya, account manager | 4.0h | 2.0h | 1.0h |
+| Sam, finance | 2.0h | 1.5h | 0.75h |
+| Priya, deal desk | 1.5h | 1.0h | 0.25h |
+| Total | 7.5h (AUD 822.50) | 4.5h (AUD 495.00) | 2.0h (AUD 223.75) |
+
+**Calculation**
+
+- Saving per renewal: 822.50 − 223.75 = AUD 598.75 and 5.5 hours
+- A year: 598.75 × 240 = AUD 143,700 and 1,320 hours
+- Net, year 1: 143,700 − 25,000 = AUD 118,700. Return: 4.7× (released capacity, not cash)
+- Against one Copilot chat, the workspace saves a further 2.5 hours per renewal: 600 hours or AUD 65,100 a year
+
+**Risk avoided (separate benefit, not added to the above).** If the 20 November brief's "discount accepted" had reached the order form on a 24-month term: 4% × AUD 712,800 × 2 years = AUD 57,024. Across the portfolio, if 5% of renewals let one term error through at AUD 20,000 each, exposure is AUD 240,000 a year; halving it is AUD 120,000 a year in avoided loss.
+
+**What stays with people.** Maya negotiates. Sam decides whether conditions are met, approves discount and payment terms, and signs the brief. Priya checks the order form. Acceptance always comes from Contoso in writing.
+
+**How to prove it.** Next 10 renewals: 5 as today, 5 in a workspace, matched by size. Measure hours by role, wrong statuses found, order forms redone and days from call to order form. Owners: Elena Vasquez, Sam Okafor, deal desk lead. Decision: move all renewals to workspaces if hours fall by 40% or more and no term errors reach an order form.
+
+### Conclusion: a workspace is the right tool for this job
+
+- **The work is shared.** Three people in three teams use the same brief. A workspace gives them the same files, rules and page. A chat gives this to one person only.
+- **The work repeats.** The brief changes after every call. The workspace keeps one current page and the finance check stays on it.
+- **The work is checked.** Every accepted term carries its quote and file, so Sam checks evidence, not memory. That caught a discount error worth AUD 57,024 on this renewal.
+- **The numbers add up.** 5.5 hours saved per renewal, 1,320 hours a year, AUD 143,700 in released capacity against AUD 25,000 to roll out. Validate with the next 10 renewals before scaling.
+
+All figures are illustrative. Replace the volumes, rates, effort and costs with your own before using this case with a customer.
