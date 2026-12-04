@@ -243,3 +243,14 @@ main h4{font-size:17px;color:var(--navy);margin:4px 0 6px}
 .v-table td:first-child{white-space:nowrap}
 .v-table.eff td:first-child{white-space:normal}
 
+
+/* landing cards: aligned rows */
+.kits{grid-auto-rows:auto}
+.kit{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:12px;align-content:start}
+.kit img{align-self:start}
+.kit h3{align-self:start}
+.kit .value-line{border-top:1px solid var(--rule);padding-top:10px;font-size:14.5px;color:var(--navy);font-weight:600;align-self:end}
+.kit .value-line span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:2px}
+.kit .cta{justify-self:start;align-self:end;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--white);background:var(--navy);padding:8px 14px}
+.kit:hover .cta{background:var(--blue)}
+@media (max-width:960px){.kit{grid-row:auto;grid-template-rows:none}}
