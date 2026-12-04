@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo C: Contract exception review | Copilot Workspaces demo kits</title>
+<meta name="description" content="A fictional Copilot Workspaces scenario: Contoso Freight's counsel reviews a supplier's redlines against the clause playbook. Download the files and run it in your own tenant.">
+<link rel="stylesheet" href="../assets/site.css?v=11">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../"><span class="mark">CW</span>Copilot Workspaces / Demo kits</a>
+    <a class="gh" href="https://github.com/AlphaBalzer/copilot-workspaces-demos/tree/main/03-contract-exception-review">View on GitHub</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img class="portrait" src="../assets/leila.png" alt="Illustrated portrait of Leila Haddad" width="120" height="120">
+    <div>
+      <div class="label">Demo C &nbsp;/&nbsp; Legal operations &nbsp;/&nbsp; Contract exception review</div>
+      <h1>Demo C: Contract exception review</h1>
+      <p>Commercial counsel and procurement review a supplier's redlines against the company's clause playbook, round after round. In this demo you build the issue list in a Copilot workspace, record each exception, and check the supplier's next redline.</p>
+      <div class="chips">
+        <span class="chip">Workspace: Contract exception review – Contoso</span>
+        <span class="chip">Page: Issue page</span>
+        <span class="chip">About 45 minutes</span>
+        <span class="chip">You and one colleague</span>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="notice"><div class="wrap">Contoso Freight, Northwind Energy and all people, clauses and figures in this kit are fictional. This is not legal advice. Don't use customer contracts in a demo.</div></div>
+
+<div class="layout">
+
+  <aside class="side">
+    <a class="btn" href="demo-kit-contract-exception-review.zip" download>Download the demo kit</a>
+    <p class="small">One zip file with the playbook, both redlines, prompts, custom instructions and screenshots.</p>
+    <ul class="toc">
+      <li class="group">Start here</li>
+      <li><a href="#shows"><span>&nbsp;</span>What the demo shows</a></li>
+      <li><a href="#why"><span>&nbsp;</span>Why use a workspace</a></li>
+      <li class="group">Background</li>
+      <li><a href="#company"><span>A</span>Contoso Freight legal</a></li>
+      <li><a href="#contract"><span>B</span>The fuel contract</a></li>
+      <li><a href="#ask"><span>C</span>Leila's task</a></li>
+      <li><a href="#people"><span>D</span>People</a></li>
+      <li class="group">Run the demo</li>
+      <li><a href="#files"><span>&nbsp;</span>Before you start</a></li>
+      <li><a href="#step1"><span>01</span>Save the files</a></li>
+      <li><a href="#step2"><span>02</span>Create the workspace</a></li>
+      <li><a href="#step3"><span>03</span>Invite procurement</a></li>
+      <li><a href="#step4"><span>04</span>Build the issue page</a></li>
+      <li><a href="#step5"><span>05</span>Decide, then check v2</a></li>
+      <li class="group">Results</li>
+      <li><a href="#results"><span>&nbsp;</span>Three ways compared</a></li>
+      <li><a href="#value"><span>&nbsp;</span>Business value case</a></li>
+    </ul>
+    <div class="who">
+      <div><b>You</b> play Leila Haddad (counsel)</div>
+      <div><b>Colleague 1</b> plays Daniel Brooks (procurement)</div>
+    </div>
+  </aside>
+
+  <main>
+
+    <section id="shows">
+      <div class="label">Start here</div>
+      <h2>What the demo shows</h2>
+      <p>Leila Haddad is commercial counsel at Contoso Freight. Northwind Energy has sent its redline of a diesel supply agreement. Leila has to find every clause that differs from Contoso's approved playbook, get the business reason from Daniel in procurement, and record which changes Contoso will accept. Then Northwind sends a second redline, and she has to check it again.</p>
+      <p>By the end of the demo you will have seen four things:</p>
+      <div class="outcomes">
+        <div><b>1</b><p>Copilot compares the redline with the playbook and quotes every clause that differs, with its clause number and who can accept it.</p></div>
+        <div><b>2</b><p>Daniel adds the business reason and Leila records each exception on the same page. Copilot doesn't decide anything.</p></div>
+        <div><b>3</b><p>In redline v2, Copilot finds a delivery change that Northwind's cover note left out, and a liability clause it said was accepted but didn't change.</p></div>
+        <div><b>4</b><p>Daniel asks what's blocking signature and gets each open clause with the person who has to act.</p></div>
+      </div>
+    </section>
+
+    <section id="why">
+      <div class="label">Start here</div>
+      <h2>Why use a workspace for this</h2>
+      <p>A contract negotiation goes through several redlines. Counsel and procurement need the same playbook, the same version history and the same record of what was agreed, every round. A workspace keeps all three together.</p>
+      <table>
+        <thead><tr><th style="width:30%">What the job needs</th><th>What the workspace does</th><th style="width:70px">Step</th></tr></thead>
+        <tbody>
+          <tr><td>Counsel and procurement work from the same playbook and redline</td><td>You add the files once. Everyone invited can open them and ask Copilot about them.</td><td>2, 3</td></tr>
+          <tr><td>Every check follows the playbook, and nobody relies on the supplier's cover note</td><td>Custom instructions set the review rules for every member's chats.</td><td>2</td></tr>
+          <tr><td>One record of each issue, the business reason and counsel's decision</td><td>Chats are private. The issue list is a shared page that Daniel and Leila both write on.</td><td>4, 5</td></tr>
+          <tr><td>The next redline is checked against what was agreed</td><td>You add v2. Copilot compares it with v1 and with the decisions on the page.</td><td>5</td></tr>
+          <tr><td>Procurement can see what's blocking signature</td><td>Daniel asks Copilot in the workspace. The answer comes from the page and both redlines.</td><td>5</td></tr>
+        </tbody>
+      </table>
+      <p><b>When you don't need a workspace:</b> if one lawyer needs a single comparison of one draft against a playbook, a Copilot chat with both files attached is enough. Use a workspace when legal and the business negotiate over several rounds and the decisions have to carry from one redline to the next.</p>
+    </section>
+
+    <section id="company">
+      <div class="label">Background A</div>
+      <h2>Contoso Freight legal</h2>
+      <p>Contoso Freight moves freight by road and rail across eastern Australia. It is the customer in <a href="../01-account-renewal/">Demo A</a> and runs the monthly review in <a href="../02-monthly-business-review/">Demo B</a>. Its legal team is small: one senior legal counsel and two commercial counsel.</p>
+      <div class="facts">
+        <div class="fact"><b>3 lawyers</b><span>for about 180 supplier contracts a year</span></div>
+        <div class="fact"><b>24</b><span>contracts a year with exceptions, about three redline rounds each</span></div>
+        <div class="fact"><b>AUD 650 / hour</b><span>for outside counsel on liability clauses</span></div>
+      </div>
+      <div class="two">
+        <div>
+          <h3 style="margin-top:0">History</h3>
+          <ul class="timeline">
+            <li><b>2019</b>Contoso hires its first in-house lawyer. Until then, all contracts went to an outside firm.</li>
+            <li><b>2022</b>Grace Liu joins as Senior Legal Counsel and writes the first clause playbooks.</li>
+            <li><b>2024</b>An auto-renewing supply contract runs a second year at old prices because nobody tracked the notice date.</li>
+            <li><b>2026</b>Playbooks cover four contract types, including fuel supply. Outside counsel still reviews every liability clause.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin-top:0">How a contract review works</h3>
+          <ol>
+            <li>The supplier sends a redline of Contoso's template.</li>
+            <li>Counsel compares each clause with the playbook and lists the differences.</li>
+            <li>Procurement gives the business reason for any change Contoso might accept.</li>
+            <li>Counsel decides each exception. Liability changes need Grace Liu's approval.</li>
+            <li>The supplier sends a new redline, and the check starts again.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="contract">
+      <div class="label">Background B</div>
+      <h2>The fuel contract</h2>
+      <p>At the December business review in Demo B, Contoso decided to accept Northwind Energy's offer of a diesel price cap of AUD 1.95 a litre for 2027. Northwind then sent its draft agreement on 27 November.</p>
+      <div class="facts">
+        <div class="fact"><b>56m litres</b><span>of diesel a year, 14 million a quarter</span></div>
+        <div class="fact"><b>About AUD 109m</b><span>a year at the AUD 1.95 cap</span></div>
+        <div class="fact"><b>20 December</b><span>the date Northwind wants to sign</span></div>
+      </div>
+      <p>Northwind's cover note says only that it confirmed the price cap. Its draft also changes the minimum purchase, the liability cap, contaminated-fuel claims and renewal.</p>
+    </section>
+
+    <section id="ask">
+      <div class="label">Background C</div>
+      <h2>Leila's task</h2>
+      <p>Grace Liu sent this email when the draft arrived.</p>
+      <div class="email">
+        <div class="hdr">From: Grace Liu, Senior Legal Counsel<br>To: Leila Haddad &nbsp;·&nbsp; Cc: Daniel Brooks<br>Date: 1 December 2026<br>Subject: Northwind fuel agreement</div>
+        <p>Leila,</p>
+        <p>Please review Northwind's draft against the fuel playbook. I need one list of every clause that differs, quoted with the clause number, with who can accept it. Anything on liability comes to me.</p>
+        <p>Daniel needs to give the business reason for anything we accept. Keep the list and your decisions together, so when their next draft comes in we check it against what we agreed, not against their cover note. Last time an auto-renewal got through that way.</p>
+        <p>Grace</p>
+      </div>
+    </section>
+
+    <section id="people">
+      <div class="label">Background D</div>
+      <h2>People</h2>
+      <table>
+        <thead><tr><th>Name</th><th>Company</th><th>Role</th><th>In the demo</th></tr></thead>
+        <tbody>
+          <tr><td>Leila Haddad</td><td>Contoso Freight</td><td>Commercial Counsel. Reviews each clause and records exceptions.</td><td>You</td></tr>
+          <tr><td>Daniel Brooks</td><td>Contoso Freight</td><td>Procurement Lead. Gives the business reason. Owns the supplier relationship.</td><td>Colleague 1</td></tr>
+          <tr><td>Grace Liu</td><td>Contoso Freight</td><td>Senior Legal Counsel. Approves liability changes.</td><td>Named in the files</td></tr>
+          <tr><td>Tom Hale</td><td>Northwind Energy</td><td>Commercial Manager. Sends the redlines.</td><td>Named in the files</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="files">
+      <div class="label">Run the demo</div>
+      <h2>Before you start</h2>
+      <ul class="checklist">
+        <li>A Microsoft 365 Copilot licence for you and your colleague.</li>
+        <li>Workspaces in the Microsoft Copilot app: go to <span class="mono">copilot.cloud.microsoft</span> and look for <b>Workspaces</b> in the left menu.</li>
+        <li>A OneDrive or SharePoint folder that you own.</li>
+        <li>One colleague to play Daniel. You can play him yourself if needed.</li>
+        <li><a href="demo-kit-contract-exception-review.zip" download>The demo kit</a>, unzipped.</li>
+      </ul>
+      <table>
+        <thead><tr><th>File in the kit</th><th>What it contains</th><th>Used in</th></tr></thead>
+        <tbody>
+          <tr><td><code>sample-files/Contoso Freight - Clause playbook (fuel supply).docx</code></td><td>Approved position, fallback and who can accept, for 12 clauses</td><td>Step 1</td></tr>
+          <tr><td><code>sample-files/Northwind Energy - Fuel supply agreement redline v1.docx</code></td><td>Northwind's first draft, with its cover note</td><td>Step 1</td></tr>
+          <tr><td><code>sample-files/round-2/Northwind Energy - Fuel supply agreement redline v2.docx</code></td><td>Northwind's second draft, with its cover note</td><td>Step 5</td></tr>
+          <tr><td><code>instructions.md</code></td><td>Custom instructions for the workspace</td><td>Step 2</td></tr>
+          <tr><td><code>prompts.md</code></td><td>Every prompt on this page, and the text Daniel and Leila paste</td><td>Steps 4, 5</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="step1">
+      <div class="stephead"><span class="num">01</span><div><h2>Save the files</h2><div class="meta">Leila &nbsp;·&nbsp; 5 minutes</div></div></div>
+      <div class="part"><div class="tag">Do</div><ol>
+        <li>In OneDrive, create a folder called <span class="mono">Contract exception review - Contoso</span>.</li>
+        <li>Upload the playbook and redline v1 from <span class="mono">sample-files/</span>. Keep <span class="mono">round-2/</span> for step 5.</li>
+      </ol></div>
+      <div class="part check"><div class="tag">Check</div><p>The folder has two files.</p></div>
+      <figure class="shot"><a href="screenshots/01-files-in-onedrive.png" target="_blank" title="Open full size"><img src="screenshots/01-files-in-onedrive.png" alt="OneDrive folder with the playbook and redline v1" loading="lazy"></a></figure>
+    </section>
+
+    <section id="step2">
+      <div class="stephead"><span class="num">02</span><div><h2>Create the workspace</h2><div class="meta">Leila &nbsp;·&nbsp; 5 minutes</div></div></div>
+      <div class="part"><div class="tag">Do</div><ol>
+        <li>Open <span class="mono">copilot.cloud.microsoft</span> and select <b>Workspaces</b>, then <b>Create a workspace</b>.</li>
+        <li>Name: <span class="mono">Contract exception review – Contoso</span></li>
+        <li>Description: paste the text below.</li>
+        <li>Under <b>Add files, meetings, and more</b>, select both files. Select <b>Create</b>.</li>
+      </ol></div>
+      <div class="prompt"><button onclick="copyText(this)">Copy</button>Contoso Freight's review of Northwind Energy's diesel supply agreement. We compare each redline with our approved clause playbook, keep one issue page with every clause that differs, and record who accepts each exception. Procurement gives the business reason and counsel records each decision.</div>
+      <figure class="shot"><a href="screenshots/02-create-workspace.png" target="_blank" title="Open full size"><img src="screenshots/02-create-workspace.png" alt="Create a shared workspace dialog with the name, description and both files" loading="lazy"></a></figure>
+      <div class="part"><div class="tag">Then</div><ol start="5">
+        <li>Select the gear icon at the bottom right, then <b>Custom instructions</b>.</li>
+        <li>Paste the text from <a href="https://github.com/AlphaBalzer/copilot-workspaces-demos/blob/main/03-contract-exception-review/instructions.md">instructions.md</a> and select <b>Save</b>.</li>
+      </ol></div>
+      <figure class="shot narrow"><a href="screenshots/02-custom-instructions-dialog.png" target="_blank" title="Open full size"><img src="screenshots/02-custom-instructions-dialog.png" alt="Custom instructions dialog showing the start of the pasted instructions" loading="lazy"></a></figure>
+      <div class="part check"><div class="tag">Check</div><p>Both files show under <b>Content</b>. Reopen <b>Custom instructions</b> and confirm the text is there.</p></div>
+    </section>
+
+    <section id="step3">
+      <div class="stephead"><span class="num">03</span><div><h2>Invite procurement</h2><div class="meta">Leila &nbsp;·&nbsp; 2 minutes</div></div></div>
+      <div class="part"><div class="tag">Do</div><ol>
+        <li>Select <b>Invite new members</b> (the person icon at the top right).</li>
+        <li>Add the colleague playing Daniel and select <b>Invite</b>.</li>
+      </ol></div>
+      <div class="part check"><div class="tag">Check</div><p>Daniel can open the redline and the playbook from the <b>Content</b> list.</p></div>
+      <figure class="shot narrow"><a href="screenshots/03-invite-procurement.png" target="_blank" title="Open full size"><img src="screenshots/03-invite-procurement.png" alt="Invite to this workspace dialog" loading="lazy"></a></figure>
+    </section>
+
+    <section id="step4">
+      <div class="stephead"><span class="num">04</span><div><h2>Build the issue page</h2><div class="meta">Leila &nbsp;·&nbsp; 10 minutes</div></div></div>
+      <div class="part"><div class="tag">Type</div><p>In the message box at the bottom of the workspace:</p></div>
+      <div class="prompt"><button onclick="copyText(this)">Copy</button>List clauses whose wording differs from our approved position. Quote the relevant passage and flag items that need counsel's review.</div>
+      <div class="part check"><div class="tag">Check</div><p>Five clauses <b>go to counsel</b>: 4.2 (price cap), 5.1 (minimum purchase), 11.1 (liability cap), 11.2 (contaminated fuel) and 14.2 (renewal). Two are <b>within fallback</b>: 8.3 (payment terms, procurement can accept) and 17.1 (governing law, counsel can accept). Each is quoted with its clause number.</p></div>
+      <figure class="shot"><a href="screenshots/04-starter-prompt.png" target="_blank" title="Open full size"><img src="screenshots/04-starter-prompt.png" alt="Copilot's answer listing the clauses to escalate, with quotes" loading="lazy"></a></figure>
+      <div class="part"><div class="tag">Type</div><p>Save it as the issue page:</p></div>
+      <div class="prompt"><button onclick="copyText(this)">Copy</button>Save this to a new page in the workspace called "Issue page". Keep the table, the quotes and the sources, and add two empty columns: "Business reason (procurement)" and "Counsel decision". Add a line at the top: "Redline v1 received 27 November 2026. Reviewed by Leila Haddad, 4 December 2026. Counsel decisions: not yet recorded."</div>
+      <div class="part check"><div class="tag">Check</div><p><b>Issue page</b> appears under <b>Content</b>, with the two empty columns.</p></div>
+      <figure class="shot"><a href="screenshots/04-issue-page.png" target="_blank" title="Open full size"><img src="screenshots/04-issue-page.png" alt="The Issue page open beside the chat" loading="lazy"></a></figure>
+    </section>
+
+    <section id="step5">
+      <div class="stephead"><span class="num">05</span><div><h2>Decide each exception, then check redline v2</h2><div class="meta">Daniel, Leila, then Daniel &nbsp;·&nbsp; 20 minutes</div></div></div>
+
+      <h3>5a. Daniel gives the business reasons</h3>
+      <div class="part"><div class="tag">Do</div><p>Daniel opens the <b>Issue page</b> and types his reasons under the first line. For the demo, paste:</p></div>
+      <div class="prompt"><button onclick="copyText(this)">Copy</button>Business reasons from procurement (Daniel Brooks, 5 December 2026):
+5.1: Eagle Farm opens on 1 March 2027 and adds about 1.2 million litres a quarter, so 80% of the 14 million litre forecast is safe. 90% is not.
+5.2: I confirm the forecast of 14,000,000 litres a quarter.
+8.3: I accept 30 days from the invoice date.</div>
+      <figure class="shot"><a href="screenshots/05-procurement-reason.png" target="_blank" title="Open full size"><img src="screenshots/05-procurement-reason.png" alt="Issue page with Daniel's business reasons" loading="lazy"></a></figure>
+
+      <h3>5b. Leila checks each passage and records her decisions</h3>
+      <div class="part"><div class="tag">Do</div><ol>
+        <li>Leila opens redline v1 and checks each quoted passage against the clause in the document.</li>
+        <li>She replaces "not yet recorded" with her name and the date, and types her decisions under Daniel's reasons. Copilot doesn't record exceptions; counsel does. For the demo, paste:</li>
+      </ol></div>
+      <div class="prompt"><button onclick="copyText(this)">Copy</button>Counsel decisions (Leila Haddad, 5 December 2026):
+4.2: Rejected. Remove the supplier's right to raise the cap.
+5.1: Exception approved at 80% take-or-pay, based on Daniel's business reason. 90% rejected.
+11.1: Rejected. Counter at AUD 10,000,000. Anything from AUD 5,000,000 needs Grace Liu's approval.
+11.2: Rejected. Claims for contaminated fuel stay uncapped.
+14.2: Rejected. Offer renewal only if Contoso opts in 90 days before the term ends.
+17.1: Accepted. New South Wales law is within the fallback.</div>
+      <figure class="shot"><a href="screenshots/05-counsel-decisions.png" target="_blank" title="Open full size"><img src="screenshots/05-counsel-decisions.png" alt="Issue page with Daniel's reasons and Leila's decisions" loading="lazy"></a></figure>
+
+      <h3>5c. Add redline v2 and ask what changed</h3>
+      <div class="part"><div class="tag">Do</div><ol>
+        <li>Upload <span class="mono">round-2/Northwind Energy - Fuel supply agreement redline v2.docx</span> to the same OneDrive folder.</li>
+        <li>In the workspace, select the paperclip icon next to <b>Content</b>, then <b>Work content</b>, and add the file.</li>
+      </ol></div>
+      <div class="prompt"><button onclick="copyText(this)">Copy</button>Northwind has sent redline v2. What changed in the flagged clauses since v1, and did any other clause change? Update the Issue page with the status of each clause.</div>
+      <div class="part check"><div class="tag">Check</div><p>4.2 is <b>resolved</b>. 5.1 now matches Leila's 80% exception. 11.1 is AUD 5m and <b>needs Grace Liu's approval</b>. 11.2 and 14.2 are <b>still open</b>. Clause 9.4 (delivery window) changed from 2 hours to 6, and Northwind's cover note didn't mention it.</p></div>
+      <figure class="shot"><a href="screenshots/05-round-two.png" target="_blank" title="Open full size"><img src="screenshots/05-round-two.png" alt="Issue page updated for redline v2" loading="lazy"></a></figure>
+
+      <h3>5d. Daniel asks what's blocking signature</h3>
+      <div class="part"><div class="tag">Type</div><p>Daniel starts a new chat in the workspace and types:</p></div>
+      <div class="prompt"><button onclick="copyText(this)">Copy</button>I'm Daniel Brooks. Northwind wants to sign by 20 December. What is still blocking signature, and who needs to act on each item?</div>
+      <div class="part check"><div class="tag">Check</div><p>Four items. Grace Liu decides on the AUD 5m liability cap (11.1). Contaminated-fuel claims (11.2), automatic renewal (14.2) and the 6-hour delivery window (9.4) are still outside the playbook and go back to Northwind.</p></div>
+      <figure class="shot"><a href="screenshots/05-next-reviewer.png" target="_blank" title="Open full size"><img src="screenshots/05-next-reviewer.png" alt="Copilot's answer to Daniel" loading="lazy"></a></figure>
+      <p class="fine">Redline v2 is dated 11 December 2026. If you run the demo before then, Copilot may point this out. Tell it to treat today as 12 December 2026.</p>
+    </section>
+
+    <section id="results">
+      <div class="label">Results</div>
+      <h2>Why a workspace, and what it's worth</h2>
+      <p>The results below come from our run of the demo on 4 December 2026. The comparison shows the same two redline rounds done three ways.</p>
+
+      <h3>The same negotiation, three ways</h3>
+      <p>Each row is one stage of the review. The left column is how Contoso works today. The middle column uses Copilot in a single chat. The right column is the workspace you built in this demo.</p>
+      <div class="threeway">
+        <div class="tw-head"></div>
+        <div class="tw-head">Today: Word, email and outside counsel</div>
+        <div class="tw-head">One Copilot chat</div>
+        <div class="tw-head ws">Copilot workspace</div>
+
+        <div class="tw-stage"><span>1</span>Review redline v1</div>
+        <div>Leila reads the whole draft against the playbook and writes an issue list in Word. Outside counsel reviews the liability clauses.</div>
+        <div>Leila attaches the draft and the playbook and gets the flagged clauses with quotes. The list stays in her chat, so she copies it into Word.</div>
+        <div class="ws">Leila gets the same list and saves it as the Issue page, with each clause, quote, playbook position and who can accept it.</div>
+
+        <div class="tw-stage"><span>2</span>Reasons and decisions</div>
+        <div>Leila emails the list to Daniel. His reasons come back in an email thread. Her decisions go into a new Word version.</div>
+        <div>Same as today. The decisions live outside the chat.</div>
+        <div class="ws">Daniel adds his reasons and Leila records each decision on the same page.</div>
+
+        <div class="tw-stage"><span>3</span>Redline v2 arrives</div>
+        <div>Leila rereads the draft, guided by Northwind's cover note. A change the note leaves out, like the delivery window, is easy to miss.</div>
+        <div>Leila attaches v1, v2 and the playbook again and pastes in her earlier decisions before asking.</div>
+        <div class="ws">Leila adds v2. Copilot compares it with v1 and with the decisions on the page, and finds the change the cover note left out.</div>
+
+        <div class="tw-stage"><span>4</span>Getting to signature</div>
+        <div>Daniel asks Leila what's still open, and waits.</div>
+        <div>Daniel asks Leila for the latest list.</div>
+        <div class="ws">Daniel asks Copilot in the workspace and gets each blocking clause with who has to act.</div>
+
+        <div class="tw-stage tw-sum">Where exceptions are recorded</div>
+        <div class="tw-sum">Word versions and email</div>
+        <div class="tw-sum">Leila's chat, Word and email</div>
+        <div class="tw-sum ws">The Issue page</div>
+
+        <div class="tw-stage tw-sum">Who can see why a clause changed</div>
+        <div class="tw-sum">Leila</div>
+        <div class="tw-sum">Leila</div>
+        <div class="tw-sum ws">Leila, Daniel and Grace</div>
+      </div>
+      <p class="fine">A single Copilot chat makes the first review faster. The workspace keeps the decisions and reasons from round one, so round two is checked against what was agreed.</p>
+
+      <h3>Evidence from the run</h3>
+      <div class="evidence">
+        <div>
+          <div class="label">Step 4</div>
+          <h4>Every difference was found and routed</h4>
+          <p>Copilot compared all 12 clauses with the playbook. It sent five to counsel, marked two as fallbacks, and named who can accept each.</p>
+          <figure class="shot"><a href="screenshots/e1-clauses-flagged.png" target="_blank" title="Open full size"><img src="screenshots/e1-clauses-flagged.png" alt="Copilot listing the clauses to escalate" loading="lazy"></a></figure>
+        </div>
+        <div>
+          <div class="label">Step 5b</div>
+          <h4>Counsel recorded each exception</h4>
+          <p>Leila's decisions sit on the page next to Daniel's reasons. Copilot used them in round two but didn't change them.</p>
+          <figure class="shot"><a href="screenshots/e2-counsel-decisions.png" target="_blank" title="Open full size"><img src="screenshots/e2-counsel-decisions.png" alt="Leila's counsel decisions on the Issue page" loading="lazy"></a></figure>
+        </div>
+        <div>
+          <div class="label">Step 5c</div>
+          <h4>A change missing from the cover note was found</h4>
+          <p>Northwind's note listed four changed clauses and said it accepted Contoso's other positions. Copilot found the delivery window had gone from 2 hours to 6, and contaminated-fuel claims were still capped.</p>
+          <figure class="shot"><a href="screenshots/e3-silent-change.png" target="_blank" title="Open full size"><img src="screenshots/e3-silent-change.png" alt="Issue page summary naming the unannounced delivery window change" loading="lazy"></a></figure>
+        </div>
+        <div>
+          <div class="label">Step 5d</div>
+          <h4>Procurement knew what was blocking signature</h4>
+          <p>Daniel got the four open items and who has to act, without waiting for Leila.</p>
+          <figure class="shot"><a href="screenshots/e4-daniel-answer.png" target="_blank" title="Open full size"><img src="screenshots/e4-daniel-answer.png" alt="Copilot telling Daniel what is blocking signature" loading="lazy"></a></figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<section id="value" class="value-band"><div class="wrap">
+  <div class="value">
+    <div class="v-top">
+      <div>
+        <div class="label">Business value case &nbsp;/&nbsp; Contoso Freight legal &nbsp;/&nbsp; illustrative</div>
+        <h2>The case for running contract reviews in a workspace</h2>
+        <p class="v-lede">For Contoso Freight's legal team, the value is less outside counsel spend, faster redline rounds, and contract exposure caught before signature. Outside counsel savings are real cash. Internal time is released capacity. Exposure caught is calculated separately and is not added to either.</p>
+      </div>
+    </div>
+
+    <div class="v-head">
+      <div><b>11h → 3.75h</b><span>legal and procurement time per redline round</span></div>
+      <div><b>AUD 58,500</b><span>a year less outside counsel spend, across 72 rounds</span></div>
+      <div><b>12 business days</b><span>sooner to signature, per contract of three rounds</span></div>
+      <div><b>AUD 5.46m</b><span>a year of price exposure removed from clause 4.2 in this contract</span></div>
+    </div>
+
+    <div class="v-grid">
+
+      <div class="v-card">
+        <div class="v-num">1</div><h3>Inputs</h3>
+        <table class="v-table">
+          <tr><td>Contracts with exceptions</td><td>24 a year</td></tr>
+          <tr><td>Redline rounds</td><td>3 per contract, 72 a year</td></tr>
+          <tr><td>Commercial counsel</td><td>AUD 190 / hour</td></tr>
+          <tr><td>Procurement lead</td><td>AUD 160 / hour</td></tr>
+          <tr><td>Outside counsel</td><td>AUD 650 / hour</td></tr>
+          <tr><td>Licences</td><td>Copilot licences already held</td></tr>
+          <tr><td>Rollout, year 1</td><td>AUD 20,000: 4 playbooks as instructions, training for 20 people</td></tr>
+        </table>
+      </div>
+
+      <div class="v-card wide">
+        <div class="v-num">2</div><h3>Time per redline round, by role</h3>
+        <table class="v-table eff">
+          <thead><tr><th>Who</th><th>Today</th><th>One chat</th><th>Workspace</th><th>What changes</th></tr></thead>
+          <tr><td>Leila, commercial counsel</td><td>6h</td><td>3.5h</td><td><b>2h</b></td><td>Checks quoted passages instead of reading the whole draft. Round two starts from her recorded decisions.</td></tr>
+          <tr><td>Daniel, procurement</td><td>3h</td><td>2.5h</td><td><b>1h</b></td><td>Writes reasons on the page instead of in an email thread. Asks Copilot what's blocking.</td></tr>
+          <tr><td>Outside counsel</td><td>2h</td><td>1.5h</td><td><b>0.75h</b></td><td>Reviews only the flagged liability passages, with the playbook position next to each.</td></tr>
+          <tr class="tot"><td>Total</td><td>11h</td><td>7.5h</td><td><b>3.75h</b></td><td>Cost per round: AUD 2,920, then AUD 2,040, then AUD 1,027.50</td></tr>
+        </table>
+        <div class="bars">
+          <div><span>Today</span><i style="width:100%"></i><em>11h · AUD 2,920</em></div>
+          <div><span>One chat</span><i style="width:68.2%"></i><em>7.5h · AUD 2,040</em></div>
+          <div><span>Workspace</span><i class="ws" style="width:34.1%"></i><em>3.75h · AUD 1,027.50</em></div>
+        </div>
+      </div>
+
+      <div class="v-card">
+        <div class="v-num">3</div><h3>Calculation</h3>
+        <div class="formula">Today: (6 × 190) + (3 × 160) + (2 × 650) = <b>AUD 2,920</b> a round</div>
+        <div class="formula">Workspace: (2 × 190) + (1 × 160) + (0.75 × 650) = <b>AUD 1,027.50</b></div>
+        <div class="formula">Outside counsel, cash: 1.25h × 650 × 72 = <b>AUD 58,500</b> a year</div>
+        <div class="formula">Internal time: ((4 × 190) + (2 × 160)) × 72 = <b>AUD 77,760</b> a year</div>
+        <div class="formula">Total: 58,500 + 77,760 = <b>AUD 136,260</b> and 7.25h × 72 = <b>522 hours</b></div>
+        <div class="formula">Net, year 1: 136,260 − 20,000 = <b>AUD 116,260</b>. Return: <b>5.8×</b></div>
+        <p class="v-note">Cycle time: about 6 business days per round today, mostly waiting for outside counsel and email replies, against about 2 in a workspace. Over three rounds, that is 12 business days sooner.</p>
+      </div>
+
+      <div class="v-card">
+        <div class="v-num">4</div><h3>Exposure caught in this contract</h3>
+        <p><b>Price cap (4.2).</b> V1 let Northwind lift the cap if its costs rose more than 5%. Removed in v2.</p>
+        <div class="formula">5% × AUD 1.95 × 56m litres = <b>AUD 5.46m</b> a year</div>
+        <p><b>Delivery window (9.4).</b> V2 widened it from 2 hours to 6, and the cover note didn't mention it. Longer windows mean drivers wait at depots.</p>
+        <div class="formula">38 depots × 2 deliveries × 52 weeks × 2 extra hours × AUD 75 = <b>AUD 592,800</b> a year</div>
+        <p><b>Contaminated fuel (11.2).</b> Still capped in v2 despite the cover note. Not quantified here.</p>
+        <p class="v-note">Exposure is not savings and is not added to the figures above. The delivery figure assumes two deliveries per depot a week and two extra waiting hours each.</p>
+      </div>
+
+      <div class="v-card">
+        <div class="v-num">5</div><h3>What stays with people</h3>
+        <ul>
+          <li>Leila decides every exception and records it on the page.</li>
+          <li>Grace Liu approves any liability change. Copilot routes it to her but doesn't approve it.</li>
+          <li>Daniel gives the business reason and negotiates with Northwind.</li>
+          <li>Leila checks each quoted passage against the redline itself.</li>
+          <li>Outside counsel still reviews liability, but only the flagged passages.</li>
+        </ul>
+      </div>
+
+      <div class="v-card full">
+        <div class="v-num">6</div><h3>How to prove it with the next six contracts</h3>
+        <div class="proof">
+          <div><span>Sample</span>The next 6 contracts with exceptions in workspaces, against the last 6 done today</div>
+          <div><span>Time</span>Counsel and procurement hours per round, logged</div>
+          <div><span>Cash</span>Outside counsel hours per round, from invoices</div>
+          <div><span>Speed</span>Business days from each redline to Contoso's reply</div>
+          <div><span>Accuracy</span>Clauses that differed from the playbook but weren't flagged, found by Grace in a spot check</div>
+          <div><span>Silent changes</span>Changes found that the supplier's cover note didn't mention</div>
+          <div><span>Owners</span>Grace Liu (accuracy and outside counsel spend), Leila Haddad (time and speed), Daniel Brooks (procurement time)</div>
+          <div class="dec"><span>Decision</span>Move all four contract types to workspaces if outside counsel hours fall by half and Grace's spot check finds no missed differences</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="v-conclusion">
+      <div class="label">Conclusion</div>
+      <h3>A workspace is the right tool for this job</h3>
+      <div class="v-points">
+        <div><b>Every clause is checked.</b><p>Copilot compares the whole redline with the playbook, quotes each difference and names who can accept it. Counsel checks quotes instead of reading the whole draft.</p></div>
+        <div><b>Changes missing from the cover note are caught.</b><p>Round two is checked against round one and the recorded decisions. The 6-hour delivery window was found, not missed.</p></div>
+        <div><b>Counsel decides, and the record stays.</b><p>Reasons and exceptions sit on one page that legal and procurement share, round after round.</p></div>
+        <div><b>The numbers add up.</b><p>AUD 58,500 a year less outside counsel spend, AUD 77,760 in released time and 12 business days sooner per contract, against AUD 20,000 to roll out. Validate on the next six contracts.</p></div>
+      </div>
+      <p class="v-fine">All figures are illustrative and use fictional Contoso Freight data. Replace the volumes, rates, hours and costs with your own before using this case with a customer. Nothing in this kit is legal advice.</p>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="wrap">
+    <div>Copilot Workspaces demo kits. All companies, people and data are fictional.<br>Not an official Microsoft publication. Not legal advice. Product screens may differ from the screenshots.</div>
+    <div><a href="../">All demo kits</a> &nbsp;·&nbsp; <a href="https://github.com/AlphaBalzer/copilot-workspaces-demos">GitHub</a></div>
+  </div>
+</footer>
+
+<script>
+function copyText(btn){
+  const c = btn.parentElement.cloneNode(true);
+  c.querySelector('button').remove();
+  navigator.clipboard.writeText(c.textContent.trim()).then(()=>{btn.textContent='Copied';setTimeout(()=>btn.textContent='Copy',1500)});
+}
+const links=[...document.querySelectorAll('.toc a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{
+  let i=0; secs.forEach((s,k)=>{ if(s && s.getBoundingClientRect().top<window.innerHeight*0.4) i=k; });
+  links.forEach((a,k)=>a.classList.toggle('active',k===i));
+},{passive:true});
+</script>
+</body>
+</html>

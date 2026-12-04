@@ -8,6 +8,6 @@ Site: https://alphabalzer.github.io/copilot-workspaces-demos/
 |---|---|---|
 | [01-account-renewal](01-account-renewal/) | A / Sales. Maya writes a renewal brief for Contoso Freight, finance checks it, and the deal desk uses it after the next call. | Available |
 | [02-monthly-business-review](02-monthly-business-review/) | B / Leadership. Theo builds the monthly review agenda, finance checks it, the chair records decisions, and next month shows who hasn't reported back. | Available |
-| 03-contract-exception-review | C / Legal operations. Leila compares a redline with the clause playbook, then checks the next redline. | Coming soon |
+| [03-contract-exception-review](03-contract-exception-review/) | C / Legal operations. Leila checks a supplier's redline against the clause playbook, records each exception, then checks the next redline against what was agreed. | Available |
 
 All people, companies and data are fictional. Don't use customer data in a demo. This is not an official Microsoft publication, and product screens may differ from the screenshots.
